@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:35:11+02:00",
+ "generated_at": "2026-12-01T16:36:03+02:00",
  "beaches": {
   "achziv": {
    "cell_lat": 33.062,
@@ -14,44 +14,44 @@
      "hours_in_axis": 24
     },
     "2026-12-02": {
-     "min": 39.52,
-     "max": 39.52,
-     "mean": 39.52,
+     "min": 39.51,
+     "max": 39.54,
+     "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.46,
-     "max": 39.52,
-     "mean": 39.51,
+     "min": 39.5,
+     "max": 39.54,
+     "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.45,
-     "max": 39.46,
-     "mean": 39.45,
+     "min": 39.48,
+     "max": 39.5,
+     "mean": 39.49,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.44,
-     "max": 39.45,
-     "mean": 39.45,
+     "min": 39.48,
+     "max": 39.49,
+     "mean": 39.49,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.34,
-     "max": 39.44,
-     "mean": 39.41,
+     "min": 39.46,
+     "max": 39.49,
+     "mean": 39.48,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.34,
-     "max": 39.36,
-     "mean": 39.35,
+     "min": 39.45,
+     "max": 39.46,
+     "mean": 39.46,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -63,51 +63,51 @@
    "dist_km": 1.9,
    "days": {
     "2026-12-01": {
-     "min": 39.52,
+     "min": 39.51,
      "max": 39.54,
-     "mean": 39.53,
+     "mean": 39.52,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
      "min": 39.54,
-     "max": 39.55,
-     "mean": 39.55,
+     "max": 39.57,
+     "mean": 39.56,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.48,
-     "max": 39.55,
-     "mean": 39.53,
+     "min": 39.53,
+     "max": 39.57,
+     "mean": 39.55,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.42,
-     "max": 39.48,
-     "mean": 39.45,
+     "min": 39.48,
+     "max": 39.53,
+     "mean": 39.5,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.42,
-     "max": 39.42,
-     "mean": 39.42,
+     "min": 39.48,
+     "max": 39.49,
+     "mean": 39.48,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.31,
-     "max": 39.42,
-     "mean": 39.37,
+     "min": 39.45,
+     "max": 39.49,
+     "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.29,
-     "max": 39.32,
-     "mean": 39.3,
+     "min": 39.42,
+     "max": 39.45,
+     "mean": 39.45,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -119,51 +119,51 @@
    "dist_km": 4.8,
    "days": {
     "2026-12-01": {
+     "min": 39.54,
+     "max": 39.55,
+     "mean": 39.55,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-02": {
+     "min": 39.53,
+     "max": 39.54,
+     "mean": 39.53,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
      "min": 39.53,
      "max": 39.55,
      "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
-    "2026-12-02": {
+    "2026-12-04": {
      "min": 39.52,
-     "max": 39.53,
+     "max": 39.55,
      "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
-    "2026-12-03": {
+    "2026-12-05": {
      "min": 39.5,
      "max": 39.52,
      "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
-    "2026-12-04": {
-     "min": 39.46,
-     "max": 39.5,
-     "mean": 39.48,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-05": {
-     "min": 39.45,
-     "max": 39.46,
-     "mean": 39.46,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
     "2026-12-06": {
-     "min": 39.35,
-     "max": 39.44,
-     "mean": 39.4,
+     "min": 39.48,
+     "max": 39.5,
+     "mean": 39.49,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.31,
-     "max": 39.36,
-     "mean": 39.34,
+     "min": 39.46,
+     "max": 39.48,
+     "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -175,51 +175,51 @@
    "dist_km": 3.3,
    "days": {
     "2026-12-01": {
-     "min": 39.5,
-     "max": 39.5,
+     "min": 39.49,
+     "max": 39.51,
      "mean": 39.5,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
-     "min": 39.47,
-     "max": 39.5,
-     "mean": 39.48,
+     "min": 39.49,
+     "max": 39.51,
+     "mean": 39.5,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.44,
-     "max": 39.47,
-     "mean": 39.45,
+     "min": 39.49,
+     "max": 39.51,
+     "mean": 39.5,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.44,
-     "max": 39.45,
-     "mean": 39.44,
+     "min": 39.48,
+     "max": 39.51,
+     "mean": 39.5,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.45,
-     "max": 39.48,
-     "mean": 39.46,
+     "min": 39.49,
+     "max": 39.5,
+     "mean": 39.5,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.39,
-     "max": 39.47,
-     "mean": 39.43,
+     "min": 39.47,
+     "max": 39.49,
+     "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.39,
-     "max": 39.41,
-     "mean": 39.4,
+     "min": 39.46,
+     "max": 39.47,
+     "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -231,51 +231,51 @@
    "dist_km": 3.1,
    "days": {
     "2026-12-01": {
-     "min": 39.45,
-     "max": 39.46,
-     "mean": 39.45,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-02": {
      "min": 39.46,
      "max": 39.47,
      "mean": 39.46,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
-    "2026-12-03": {
+    "2026-12-02": {
      "min": 39.47,
-     "max": 39.49,
-     "mean": 39.49,
+     "max": 39.5,
+     "mean": 39.48,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
+     "min": 39.5,
+     "max": 39.53,
+     "mean": 39.52,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.48,
-     "max": 39.49,
-     "mean": 39.48,
+     "min": 39.5,
+     "max": 39.53,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.48,
-     "max": 39.48,
-     "mean": 39.48,
+     "min": 39.5,
+     "max": 39.51,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.41,
-     "max": 39.48,
-     "mean": 39.44,
+     "min": 39.48,
+     "max": 39.5,
+     "mean": 39.49,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.39,
-     "max": 39.41,
-     "mean": 39.4,
+     "min": 39.47,
+     "max": 39.48,
+     "mean": 39.48,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -288,50 +288,50 @@
    "days": {
     "2026-12-01": {
      "min": 39.51,
-     "max": 39.55,
-     "mean": 39.53,
+     "max": 39.56,
+     "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
-     "min": 39.54,
+     "min": 39.55,
      "max": 39.56,
      "mean": 39.56,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.51,
-     "max": 39.54,
+     "min": 39.53,
+     "max": 39.55,
      "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.48,
-     "max": 39.51,
+     "min": 39.44,
+     "max": 39.53,
      "mean": 39.49,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
+     "min": 39.48,
+     "max": 39.48,
+     "mean": 39.48,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-06": {
      "min": 39.47,
      "max": 39.48,
      "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
-    "2026-12-06": {
-     "min": 39.4,
-     "max": 39.47,
-     "mean": 39.43,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
     "2026-12-07": {
-     "min": 39.39,
-     "max": 39.41,
-     "mean": 39.4,
+     "min": 39.46,
+     "max": 39.47,
+     "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -351,43 +351,43 @@
     },
     "2026-12-02": {
      "min": 39.55,
-     "max": 39.56,
+     "max": 39.57,
      "mean": 39.56,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.52,
+     "min": 39.54,
      "max": 39.55,
      "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.47,
-     "max": 39.52,
+     "min": 39.4,
+     "max": 39.54,
      "mean": 39.49,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.46,
-     "max": 39.47,
-     "mean": 39.47,
+     "min": 39.48,
+     "max": 39.48,
+     "mean": 39.48,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.38,
-     "max": 39.46,
-     "mean": 39.42,
+     "min": 39.47,
+     "max": 39.48,
+     "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.38,
-     "max": 39.39,
-     "mean": 39.39,
+     "min": 39.46,
+     "max": 39.47,
+     "mean": 39.47,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -406,44 +406,44 @@
      "hours_in_axis": 24
     },
     "2026-12-02": {
-     "min": 39.52,
+     "min": 39.51,
      "max": 39.55,
      "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.5,
+     "min": 39.51,
      "max": 39.52,
      "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.47,
-     "max": 39.5,
-     "mean": 39.49,
+     "min": 39.5,
+     "max": 39.52,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.47,
-     "max": 39.47,
-     "mean": 39.47,
+     "min": 39.51,
+     "max": 39.51,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.42,
-     "max": 39.47,
-     "mean": 39.45,
+     "min": 39.51,
+     "max": 39.51,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.42,
-     "max": 39.44,
-     "mean": 39.43,
+     "min": 39.51,
+     "max": 39.54,
+     "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -457,49 +457,49 @@
     "2026-12-01": {
      "min": 39.55,
      "max": 39.56,
-     "mean": 39.55,
+     "mean": 39.56,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
      "min": 39.53,
      "max": 39.55,
-     "mean": 39.53,
+     "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.52,
+     "min": 39.53,
+     "max": 39.53,
+     "mean": 39.53,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-04": {
+     "min": 39.5,
      "max": 39.53,
      "mean": 39.52,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
-    "2026-12-04": {
-     "min": 39.47,
-     "max": 39.51,
-     "mean": 39.49,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
     "2026-12-05": {
-     "min": 39.47,
-     "max": 39.48,
-     "mean": 39.47,
+     "min": 39.51,
+     "max": 39.51,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.41,
-     "max": 39.47,
-     "mean": 39.45,
+     "min": 39.51,
+     "max": 39.53,
+     "mean": 39.52,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.4,
-     "max": 39.42,
-     "mean": 39.41,
+     "min": 39.52,
+     "max": 39.53,
+     "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -512,50 +512,50 @@
    "days": {
     "2026-12-01": {
      "min": 39.56,
-     "max": 39.57,
-     "mean": 39.56,
+     "max": 39.58,
+     "mean": 39.57,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
-     "min": 39.55,
+     "min": 39.54,
      "max": 39.56,
      "mean": 39.55,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.51,
-     "max": 39.55,
+     "min": 39.53,
+     "max": 39.54,
      "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.46,
-     "max": 39.51,
-     "mean": 39.48,
+     "min": 39.5,
+     "max": 39.53,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.46,
-     "max": 39.47,
-     "mean": 39.46,
+     "min": 39.5,
+     "max": 39.51,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.4,
-     "max": 39.47,
-     "mean": 39.44,
+     "min": 39.51,
+     "max": 39.52,
+     "mean": 39.52,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.39,
-     "max": 39.41,
-     "mean": 39.4,
+     "min": 39.51,
+     "max": 39.53,
+     "mean": 39.52,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -569,238 +569,14 @@
     "2026-12-01": {
      "min": 39.54,
      "max": 39.55,
-     "mean": 39.55,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-02": {
-     "min": 39.52,
-     "max": 39.54,
-     "mean": 39.53,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-03": {
-     "min": 39.51,
-     "max": 39.52,
-     "mean": 39.52,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-04": {
-     "min": 39.45,
-     "max": 39.5,
-     "mean": 39.48,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-05": {
-     "min": 39.45,
-     "max": 39.46,
-     "mean": 39.45,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-06": {
-     "min": 39.36,
-     "max": 39.46,
-     "mean": 39.41,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-07": {
-     "min": 39.32,
-     "max": 39.35,
-     "mean": 39.34,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    }
-   }
-  },
-  "telaviv-frishman": {
-   "cell_lat": 32.062,
-   "cell_lon": 34.75,
-   "dist_km": 2.6,
-   "days": {
-    "2026-12-01": {
-     "min": 39.56,
-     "max": 39.57,
-     "mean": 39.57,
+     "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
      "min": 39.54,
-     "max": 39.57,
-     "mean": 39.55,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-03": {
-     "min": 39.51,
-     "max": 39.54,
-     "mean": 39.53,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-04": {
-     "min": 39.43,
-     "max": 39.5,
-     "mean": 39.47,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-05": {
-     "min": 39.44,
-     "max": 39.47,
-     "mean": 39.46,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-06": {
-     "min": 39.32,
-     "max": 39.47,
-     "mean": 39.41,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-07": {
-     "min": 39.28,
-     "max": 39.31,
-     "mean": 39.28,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    }
-   }
-  },
-  "jaffa": {
-   "cell_lat": 32.062,
-   "cell_lon": 34.75,
-   "dist_km": 2.2,
-   "days": {
-    "2026-12-01": {
-     "min": 39.56,
-     "max": 39.57,
-     "mean": 39.57,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-02": {
-     "min": 39.54,
-     "max": 39.57,
-     "mean": 39.55,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-03": {
-     "min": 39.51,
-     "max": 39.54,
-     "mean": 39.53,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-04": {
-     "min": 39.43,
-     "max": 39.5,
-     "mean": 39.47,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-05": {
-     "min": 39.44,
-     "max": 39.47,
-     "mean": 39.46,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-06": {
-     "min": 39.32,
-     "max": 39.47,
-     "mean": 39.41,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-07": {
-     "min": 39.28,
-     "max": 39.31,
-     "mean": 39.28,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    }
-   }
-  },
-  "rishon-lezion": {
-   "cell_lat": 31.979,
-   "cell_lon": 34.708,
-   "dist_km": 1.6,
-   "days": {
-    "2026-12-01": {
-     "min": 39.56,
-     "max": 39.57,
-     "mean": 39.57,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-02": {
-     "min": 39.57,
-     "max": 39.59,
-     "mean": 39.58,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-03": {
-     "min": 39.55,
-     "max": 39.59,
-     "mean": 39.57,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-04": {
-     "min": 39.5,
      "max": 39.55,
-     "mean": 39.52,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-05": {
-     "min": 39.5,
-     "max": 39.52,
-     "mean": 39.51,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-06": {
-     "min": 39.4,
-     "max": 39.52,
-     "mean": 39.47,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-07": {
-     "min": 39.36,
-     "max": 39.39,
-     "mean": 39.38,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    }
-   }
-  },
-  "palmachim": {
-   "cell_lat": 31.938,
-   "cell_lon": 34.667,
-   "dist_km": 3.8,
-   "days": {
-    "2026-12-01": {
-     "min": 39.58,
-     "max": 39.6,
-     "mean": 39.6,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-02": {
-     "min": 39.56,
-     "max": 39.6,
-     "mean": 39.57,
+     "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
@@ -812,30 +588,254 @@
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.52,
-     "max": 39.55,
+     "min": 39.53,
+     "max": 39.57,
      "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.52,
-     "max": 39.53,
-     "mean": 39.52,
+     "min": 39.53,
+     "max": 39.54,
+     "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.47,
-     "max": 39.53,
-     "mean": 39.51,
+     "min": 39.52,
+     "max": 39.54,
+     "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.38,
-     "max": 39.47,
-     "mean": 39.41,
+     "min": 39.51,
+     "max": 39.52,
+     "mean": 39.52,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    }
+   }
+  },
+  "telaviv-frishman": {
+   "cell_lat": 32.062,
+   "cell_lon": 34.75,
+   "dist_km": 2.6,
+   "days": {
+    "2026-12-01": {
+     "min": 39.57,
+     "max": 39.59,
+     "mean": 39.58,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-02": {
+     "min": 39.58,
+     "max": 39.59,
+     "mean": 39.59,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
+     "min": 39.58,
+     "max": 39.59,
+     "mean": 39.59,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-04": {
+     "min": 39.54,
+     "max": 39.59,
+     "mean": 39.55,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-05": {
+     "min": 39.54,
+     "max": 39.55,
+     "mean": 39.54,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-06": {
+     "min": 39.51,
+     "max": 39.54,
+     "mean": 39.52,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-07": {
+     "min": 39.49,
+     "max": 39.51,
+     "mean": 39.51,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    }
+   }
+  },
+  "jaffa": {
+   "cell_lat": 32.062,
+   "cell_lon": 34.75,
+   "dist_km": 2.2,
+   "days": {
+    "2026-12-01": {
+     "min": 39.57,
+     "max": 39.59,
+     "mean": 39.58,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-02": {
+     "min": 39.58,
+     "max": 39.59,
+     "mean": 39.59,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
+     "min": 39.58,
+     "max": 39.59,
+     "mean": 39.59,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-04": {
+     "min": 39.54,
+     "max": 39.59,
+     "mean": 39.55,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-05": {
+     "min": 39.54,
+     "max": 39.55,
+     "mean": 39.54,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-06": {
+     "min": 39.51,
+     "max": 39.54,
+     "mean": 39.52,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-07": {
+     "min": 39.49,
+     "max": 39.51,
+     "mean": 39.51,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    }
+   }
+  },
+  "rishon-lezion": {
+   "cell_lat": 31.979,
+   "cell_lon": 34.708,
+   "dist_km": 1.6,
+   "days": {
+    "2026-12-01": {
+     "min": 39.54,
+     "max": 39.56,
+     "mean": 39.55,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-02": {
+     "min": 39.56,
+     "max": 39.59,
+     "mean": 39.58,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
+     "min": 39.58,
+     "max": 39.6,
+     "mean": 39.59,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-04": {
+     "min": 39.54,
+     "max": 39.59,
+     "mean": 39.56,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-05": {
+     "min": 39.54,
+     "max": 39.55,
+     "mean": 39.55,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-06": {
+     "min": 39.52,
+     "max": 39.54,
+     "mean": 39.53,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-07": {
+     "min": 39.51,
+     "max": 39.51,
+     "mean": 39.51,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    }
+   }
+  },
+  "palmachim": {
+   "cell_lat": 31.938,
+   "cell_lon": 34.667,
+   "dist_km": 3.8,
+   "days": {
+    "2026-12-01": {
+     "min": 39.53,
+     "max": 39.59,
+     "mean": 39.56,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-02": {
+     "min": 39.58,
+     "max": 39.59,
+     "mean": 39.59,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
+     "min": 39.58,
+     "max": 39.59,
+     "mean": 39.59,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-04": {
+     "min": 39.55,
+     "max": 39.58,
+     "mean": 39.56,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-05": {
+     "min": 39.55,
+     "max": 39.57,
+     "mean": 39.56,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-06": {
+     "min": 39.51,
+     "max": 39.56,
+     "mean": 39.53,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-07": {
+     "min": 39.51,
+     "max": 39.52,
+     "mean": 39.52,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -847,51 +847,51 @@
    "dist_km": 1.9,
    "days": {
     "2026-12-01": {
-     "min": 39.59,
-     "max": 39.6,
-     "mean": 39.6,
+     "min": 39.58,
+     "max": 39.59,
+     "mean": 39.59,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
+     "min": 39.57,
+     "max": 39.57,
+     "mean": 39.57,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
+     "min": 39.57,
+     "max": 39.6,
+     "mean": 39.58,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-04": {
      "min": 39.55,
      "max": 39.6,
      "mean": 39.57,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
-    "2026-12-03": {
-     "min": 39.55,
-     "max": 39.55,
-     "mean": 39.55,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-04": {
-     "min": 39.54,
-     "max": 39.55,
-     "mean": 39.54,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
     "2026-12-05": {
-     "min": 39.54,
-     "max": 39.56,
-     "mean": 39.55,
+     "min": 39.57,
+     "max": 39.59,
+     "mean": 39.59,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.45,
-     "max": 39.56,
-     "mean": 39.52,
+     "min": 39.53,
+     "max": 39.59,
+     "mean": 39.57,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.3,
-     "max": 39.44,
-     "mean": 39.34,
+     "min": 39.51,
+     "max": 39.53,
+     "mean": 39.51,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -903,51 +903,51 @@
    "dist_km": 2.6,
    "days": {
     "2026-12-01": {
-     "min": 39.58,
-     "max": 39.59,
-     "mean": 39.58,
+     "min": 39.59,
+     "max": 39.61,
+     "mean": 39.6,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
-     "min": 39.58,
-     "max": 39.59,
-     "mean": 39.58,
+     "min": 39.61,
+     "max": 39.61,
+     "mean": 39.61,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-03": {
-     "min": 39.56,
-     "max": 39.58,
-     "mean": 39.58,
+     "min": 39.61,
+     "max": 39.63,
+     "mean": 39.62,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-04": {
-     "min": 39.54,
-     "max": 39.55,
-     "mean": 39.55,
+     "min": 39.6,
+     "max": 39.63,
+     "mean": 39.61,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.54,
-     "max": 39.57,
-     "mean": 39.55,
+     "min": 39.6,
+     "max": 39.6,
+     "mean": 39.6,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.39,
-     "max": 39.57,
-     "mean": 39.51,
+     "min": 39.57,
+     "max": 39.6,
+     "mean": 39.59,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.31,
-     "max": 39.38,
-     "mean": 39.32,
+     "min": 39.48,
+     "max": 39.57,
+     "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -960,50 +960,50 @@
    "days": {
     "2026-12-01": {
      "min": 39.57,
-     "max": 39.6,
-     "mean": 39.58,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-02": {
-     "min": 39.59,
-     "max": 39.6,
-     "mean": 39.6,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-03": {
-     "min": 39.57,
-     "max": 39.59,
-     "mean": 39.58,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-04": {
-     "min": 39.57,
-     "max": 39.59,
-     "mean": 39.58,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-05": {
-     "min": 39.58,
-     "max": 39.6,
+     "max": 39.61,
      "mean": 39.59,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
+    "2026-12-02": {
+     "min": 39.6,
+     "max": 39.61,
+     "mean": 39.61,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-03": {
+     "min": 39.6,
+     "max": 39.64,
+     "mean": 39.62,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-04": {
+     "min": 39.6,
+     "max": 39.64,
+     "mean": 39.62,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
+    "2026-12-05": {
+     "min": 39.6,
+     "max": 39.61,
+     "mean": 39.6,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
     "2026-12-06": {
-     "min": 39.44,
-     "max": 39.6,
-     "mean": 39.53,
+     "min": 39.54,
+     "max": 39.61,
+     "mean": 39.58,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.39,
-     "max": 39.44,
-     "mean": 39.4,
+     "min": 39.53,
+     "max": 39.54,
+     "mean": 39.54,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
@@ -1015,51 +1015,51 @@
    "dist_km": 3.7,
    "days": {
     "2026-12-01": {
-     "min": 39.61,
-     "max": 39.62,
-     "mean": 39.62,
+     "min": 39.6,
+     "max": 39.61,
+     "mean": 39.61,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-02": {
      "min": 39.6,
      "max": 39.62,
-     "mean": 39.61,
-     "hours_valid": 24,
-     "hours_in_axis": 24
-    },
-    "2026-12-03": {
-     "min": 39.59,
-     "max": 39.62,
      "mean": 39.6,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
+    "2026-12-03": {
+     "min": 39.63,
+     "max": 39.66,
+     "mean": 39.65,
+     "hours_valid": 24,
+     "hours_in_axis": 24
+    },
     "2026-12-04": {
-     "min": 39.62,
-     "max": 39.62,
-     "mean": 39.62,
+     "min": 39.63,
+     "max": 39.66,
+     "mean": 39.64,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-05": {
-     "min": 39.59,
-     "max": 39.62,
-     "mean": 39.61,
+     "min": 39.62,
+     "max": 39.64,
+     "mean": 39.64,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-06": {
-     "min": 39.46,
-     "max": 39.58,
-     "mean": 39.52,
+     "min": 39.57,
+     "max": 39.61,
+     "mean": 39.58,
      "hours_valid": 24,
      "hours_in_axis": 24
     },
     "2026-12-07": {
-     "min": 39.43,
-     "max": 39.46,
-     "mean": 39.44,
+     "min": 39.46,
+     "max": 39.57,
+     "mean": 39.53,
      "hours_valid": 24,
      "hours_in_axis": 24
     }
