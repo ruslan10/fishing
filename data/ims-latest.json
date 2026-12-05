@@ -1,6 +1,8 @@
 {
  "available": true,
  "issued_at": "2026-12-05 00:07:00",
+ "checked_at": "2026-12-05T03:53:44.168850+00:00",
+ "source_url": "https://ims.gov.il/he/coasts",
  "regions": {
   "north": {
    "name_he": "חוף צפון",
@@ -8,25 +10,25 @@
     {
      "valid_from": "2026-12-05 08:00:00",
      "valid_to": "2026-12-05 20:00:00",
-     "sea_temp": 22,
-     "wind_dir_from": 180,
-     "wind_dir_to": 225,
-     "wind_speed_from": 15,
-     "wind_speed_to": 30,
-     "wave_from_cm": 90,
-     "wave_to_cm": 170,
+     "wave_from_cm": 90.0,
+     "wave_to_cm": 170.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 30.0,
+     "wind_dir_from": 180.0,
+     "wind_dir_to": 225.0,
+     "sea_temp": 22.0,
      "sea_state_he": "גלי עד גבה גלים"
     },
     {
      "valid_from": "2026-12-05 20:00:00",
      "valid_to": "2026-12-06 08:00:00",
-     "sea_temp": 22,
-     "wind_dir_from": 225,
-     "wind_dir_to": 135,
-     "wind_speed_from": 15,
-     "wind_speed_to": 35,
-     "wave_from_cm": 90,
-     "wave_to_cm": 200,
+     "wave_from_cm": 90.0,
+     "wave_to_cm": 200.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 35.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 135.0,
+     "sea_temp": 22.0,
      "sea_state_he": "גלי עד גבה גלים"
     }
    ]
@@ -37,25 +39,25 @@
     {
      "valid_from": "2026-12-05 08:00:00",
      "valid_to": "2026-12-05 20:00:00",
-     "sea_temp": 22,
-     "wind_dir_from": 180,
-     "wind_dir_to": 225,
-     "wind_speed_from": 15,
-     "wind_speed_to": 30,
-     "wave_from_cm": 90,
-     "wave_to_cm": 170,
+     "wave_from_cm": 90.0,
+     "wave_to_cm": 170.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 30.0,
+     "wind_dir_from": 180.0,
+     "wind_dir_to": 225.0,
+     "sea_temp": 22.0,
      "sea_state_he": "גלי עד גבה גלים"
     },
     {
      "valid_from": "2026-12-05 20:00:00",
      "valid_to": "2026-12-06 08:00:00",
-     "sea_temp": 22,
-     "wind_dir_from": 225,
-     "wind_dir_to": 135,
-     "wind_speed_from": 15,
-     "wind_speed_to": 35,
-     "wave_from_cm": 90,
-     "wave_to_cm": 200,
+     "wave_from_cm": 90.0,
+     "wave_to_cm": 200.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 35.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 135.0,
+     "sea_temp": 22.0,
      "sea_state_he": "גלי עד גבה גלים"
     }
    ]
@@ -66,30 +68,28 @@
     {
      "valid_from": "2026-12-05 08:00:00",
      "valid_to": "2026-12-05 20:00:00",
-     "sea_temp": 22,
-     "wind_dir_from": 180,
-     "wind_dir_to": 225,
-     "wind_speed_from": 15,
-     "wind_speed_to": 30,
-     "wave_from_cm": 90,
-     "wave_to_cm": 170,
+     "wave_from_cm": 90.0,
+     "wave_to_cm": 170.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 30.0,
+     "wind_dir_from": 180.0,
+     "wind_dir_to": 225.0,
+     "sea_temp": 22.0,
      "sea_state_he": "גלי עד גבה גלים"
     },
     {
      "valid_from": "2026-12-05 20:00:00",
      "valid_to": "2026-12-06 08:00:00",
-     "sea_temp": 22,
-     "wind_dir_from": 225,
-     "wind_dir_to": 135,
-     "wind_speed_from": 15,
-     "wind_speed_to": 35,
-     "wave_from_cm": 90,
-     "wave_to_cm": 200,
+     "wave_from_cm": 90.0,
+     "wave_to_cm": 200.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 35.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 135.0,
+     "sea_temp": 22.0,
      "sea_state_he": "גלי עד גבה גלים"
     }
    ]
   }
- },
- "checked_at": "2026-12-05T02:58:26.808Z",
- "source_url": "https://ims.gov.il/he/coasts"
+ }
 }
