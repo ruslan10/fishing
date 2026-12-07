@@ -1,8 +1,8 @@
 {
   "state": "not_updating",
-  "checked_at": "2026-12-07T03:10:25+02:00",
+  "checked_at": "2026-12-07T05:10:14+02:00",
   "affected_after_utc": null,
-  "provider_arco_updated_at": "2026-12-06T18:09:10.990Z",
+  "provider_arco_updated_at": "2026-12-07T02:59:18.737Z",
   "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
   "evidence": "provider catalogue metadata used by normal open_dataset",
   "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
