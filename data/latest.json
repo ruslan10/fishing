@@ -491,7 +491,7 @@
   ]
  },
  "environment_history": {
-  "retrieved_at": "2026-12-13T16:24:45.384279+02:00",
+  "retrieved_at": "2026-12-13T18:19:46.173652+02:00",
   "date": "2026-12-13",
   "cutoff": "2026-12-13T00:00:00+02:00",
   "source_kind": "modeled_recent_past_not_observations",
@@ -36853,32 +36853,32 @@
  },
  "ims": {
   "available": true,
-  "issued_at": "2026-12-13 00:55:00",
+  "issued_at": "2026-12-13 16:27:00",
   "regions": {
    "north": {
     "name_he": "חוף צפון",
     "slots": [
-     {
-      "valid_from": "2026-12-13 08:00:00",
-      "valid_to": "2026-12-13 20:00:00",
-      "sea_temp": 21,
-      "wind_dir_from": 135,
-      "wind_dir_to": 225,
-      "wind_speed_from": 15,
-      "wind_speed_to": 35,
-      "wave_from_cm": 60,
-      "wave_to_cm": 180,
-      "sea_state_he": "גלי עד גבה גלים"
-     },
      {
       "valid_from": "2026-12-13 20:00:00",
       "valid_to": "2026-12-14 08:00:00",
       "sea_temp": 21,
       "wind_dir_from": 135,
       "wind_dir_to": 225,
-      "wind_speed_from": 15,
+      "wind_speed_from": 20,
       "wind_speed_to": 40,
-      "wave_from_cm": 140,
+      "wave_from_cm": 160,
+      "wave_to_cm": 260,
+      "sea_state_he": "גבה גלים עד רוגש"
+     },
+     {
+      "valid_from": "2026-12-14 08:00:00",
+      "valid_to": "2026-12-14 20:00:00",
+      "sea_temp": 21,
+      "wind_dir_from": 135,
+      "wind_dir_to": 225,
+      "wind_speed_from": 20,
+      "wind_speed_to": 40,
+      "wave_from_cm": 190,
       "wave_to_cm": 260,
       "sea_state_he": "גבה גלים עד רוגש"
      }
@@ -36888,26 +36888,26 @@
     "name_he": "חוף מרכז",
     "slots": [
      {
-      "valid_from": "2026-12-13 08:00:00",
-      "valid_to": "2026-12-13 20:00:00",
-      "sea_temp": 21,
-      "wind_dir_from": 135,
-      "wind_dir_to": 225,
-      "wind_speed_from": 15,
-      "wind_speed_to": 35,
-      "wave_from_cm": 60,
-      "wave_to_cm": 180,
-      "sea_state_he": "גלי עד גבה גלים"
-     },
-     {
       "valid_from": "2026-12-13 20:00:00",
       "valid_to": "2026-12-14 08:00:00",
       "sea_temp": 21,
       "wind_dir_from": 135,
       "wind_dir_to": 225,
-      "wind_speed_from": 15,
+      "wind_speed_from": 20,
       "wind_speed_to": 40,
-      "wave_from_cm": 140,
+      "wave_from_cm": 160,
+      "wave_to_cm": 260,
+      "sea_state_he": "גבה גלים עד רוגש"
+     },
+     {
+      "valid_from": "2026-12-14 08:00:00",
+      "valid_to": "2026-12-14 20:00:00",
+      "sea_temp": 21,
+      "wind_dir_from": 135,
+      "wind_dir_to": 225,
+      "wind_speed_from": 20,
+      "wind_speed_to": 40,
+      "wave_from_cm": 190,
       "wave_to_cm": 260,
       "sea_state_he": "גבה גלים עד רוגש"
      }
@@ -36917,26 +36917,26 @@
     "name_he": "חוף דרום",
     "slots": [
      {
-      "valid_from": "2026-12-13 08:00:00",
-      "valid_to": "2026-12-13 20:00:00",
-      "sea_temp": 21,
-      "wind_dir_from": 135,
-      "wind_dir_to": 225,
-      "wind_speed_from": 15,
-      "wind_speed_to": 35,
-      "wave_from_cm": 60,
-      "wave_to_cm": 180,
-      "sea_state_he": "גלי עד גבה גלים"
-     },
-     {
       "valid_from": "2026-12-13 20:00:00",
       "valid_to": "2026-12-14 08:00:00",
       "sea_temp": 21,
       "wind_dir_from": 135,
       "wind_dir_to": 225,
-      "wind_speed_from": 15,
+      "wind_speed_from": 20,
       "wind_speed_to": 40,
-      "wave_from_cm": 140,
+      "wave_from_cm": 160,
+      "wave_to_cm": 260,
+      "sea_state_he": "גבה גלים עד רוגש"
+     },
+     {
+      "valid_from": "2026-12-14 08:00:00",
+      "valid_to": "2026-12-14 20:00:00",
+      "sea_temp": 21,
+      "wind_dir_from": 135,
+      "wind_dir_to": 225,
+      "wind_speed_from": 20,
+      "wind_speed_to": 40,
+      "wave_from_cm": 190,
       "wave_to_cm": 260,
       "sea_state_he": "גבה גלים עד רוגש"
      }
@@ -36953,9 +36953,9 @@
    "wave_cm": "<50;50..100;>100..<200;200..300;>300",
    "wind_kmh": "<12;12..<20;20..<29;29..<50;>=50"
   },
-  "issue_id": "2026-12-13T16-24-47-b5e667",
-  "issued_at_local": "2026-12-13T16:24:47",
-  "issued_at_utc": "2026-12-13T14:24:47.490Z",
+  "issue_id": "2026-12-13T18-19-48-005567",
+  "issued_at_local": "2026-12-13T18:19:48",
+  "issued_at_utc": "2026-12-13T16:19:48.606Z",
   "timezone": "Asia/Jerusalem",
   "valid_from": "2026-12-13",
   "valid_to": "2026-12-19",
@@ -36967,10 +36967,10 @@
     "ncep_gfswave025"
    ],
    "spread": "largest simultaneous hourly spread, never a calibrated confidence interval",
-   "copernicus_retrieved_at": "2026-12-13T16:24:29+02:00",
+   "copernicus_retrieved_at": "2026-12-13T18:19:08+02:00",
    "copernicus_provider_status": {
     "state": "not_updating",
-    "checked_at": "2026-12-13T16:24:29+02:00",
+    "checked_at": "2026-12-13T18:19:08+02:00",
     "affected_after_utc": null,
     "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
     "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -37060,7 +37060,7 @@
   },
   "scoring_note_he": "כרטיסי הדגים איכותניים בלבד, בהיקף דיג ז'ירז'ור מהחוף - ללא ציון התאמה מספרי: אין מקור מאומת לספי עונה/שעות/גלים/רוח/טמפרטורה למין. צבע הגלים וצבע הרוח המתמשכת מוצגים בנפרד, לפי השיא היומי או בטווח השעות. עמודת התנאים מחזירה את ציון ההשוואה הניסיוני המקורי 0–100, המחושב מממוצעי החלון ומשבים, בנפרד מסולם הצבעים של המדידות. הסולם מקומי וניסיוני, לא תחזית תפיסה ולא דירוג בטיחות.",
   "stale_beaches": [],
-  "issue_file": "issues/2026-12-13T16-24-47-b5e667.json"
+  "issue_file": "issues/2026-12-13T18-19-48-005567.json"
  },
  "beaches": [
   {
@@ -37069,7 +37069,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 33.0625,
     "cell_lon": 35.083336,
     "dist_km": 1.9,
@@ -37087,7 +37087,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -37097,14 +37097,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 33.0625,
@@ -39831,7 +39831,7 @@
        "wave_max": 1.17,
        "wind_min_kmh": 15.9,
        "wind_max_kmh": 20.9,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -42922,7 +42922,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 33.020832,
     "cell_lon": 35.083336,
     "dist_km": 1.9,
@@ -42940,7 +42940,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -42950,14 +42950,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 33.020832,
@@ -45684,7 +45684,7 @@
        "wave_max": 1.12,
        "wind_min_kmh": 11.3,
        "wind_max_kmh": 18.3,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -48775,7 +48775,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.9375,
     "cell_lon": 35.041668,
     "dist_km": 4.2,
@@ -48793,7 +48793,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -48803,14 +48803,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.9375,
@@ -51537,7 +51537,7 @@
        "wave_max": 1.16,
        "wind_min_kmh": 6.9,
        "wind_max_kmh": 17.8,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -54628,7 +54628,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.854168,
     "cell_lon": 34.958336,
     "dist_km": 3.2,
@@ -54646,7 +54646,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -54656,14 +54656,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.854168,
@@ -57390,7 +57390,7 @@
        "wave_max": 1.21,
        "wind_min_kmh": 9.5,
        "wind_max_kmh": 21.1,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -60481,7 +60481,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.729168,
     "cell_lon": 34.916668,
     "dist_km": 3,
@@ -60499,7 +60499,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -60509,14 +60509,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.729168,
@@ -63243,7 +63243,7 @@
        "wave_max": 1.25,
        "wind_min_kmh": 10.1,
        "wind_max_kmh": 16.9,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -66334,7 +66334,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.604168,
     "cell_lon": 34.875,
     "dist_km": 4,
@@ -66352,7 +66352,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -66362,14 +66362,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.604168,
@@ -69096,7 +69096,7 @@
        "wave_max": 1.35,
        "wind_min_kmh": 10,
        "wind_max_kmh": 18.1,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -72187,7 +72187,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.520832,
     "cell_lon": 34.875,
     "dist_km": 2.9,
@@ -72205,7 +72205,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -72215,14 +72215,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.520832,
@@ -74949,7 +74949,7 @@
        "wave_max": 1.24,
        "wind_min_kmh": 12.5,
        "wind_max_kmh": 15.4,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -78040,7 +78040,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.4375,
     "cell_lon": 34.833336,
     "dist_km": 4.2,
@@ -78058,7 +78058,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -78068,14 +78068,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.4375,
@@ -80802,7 +80802,7 @@
        "wave_max": 1.33,
        "wind_min_kmh": 12.5,
        "wind_max_kmh": 15.4,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -83893,7 +83893,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.395832,
     "cell_lon": 34.833336,
     "dist_km": 3.8,
@@ -83911,7 +83911,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -83921,14 +83921,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.395832,
@@ -86655,7 +86655,7 @@
        "wave_max": 1.28,
        "wind_min_kmh": 12.5,
        "wind_max_kmh": 16.3,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -89746,7 +89746,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.354168,
     "cell_lon": 34.833336,
     "dist_km": 4.1,
@@ -89764,7 +89764,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -89774,14 +89774,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.354168,
@@ -92508,7 +92508,7 @@
        "wave_max": 1.2,
        "wind_min_kmh": 16,
        "wind_max_kmh": 20.2,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -95599,7 +95599,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.1875,
     "cell_lon": 34.791668,
     "dist_km": 2.5,
@@ -95617,7 +95617,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -95627,14 +95627,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.1875,
@@ -98361,7 +98361,7 @@
        "wave_max": 1.14,
        "wind_min_kmh": 11.8,
        "wind_max_kmh": 16.1,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -101452,7 +101452,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.0625,
     "cell_lon": 34.75,
     "dist_km": 2.4,
@@ -101470,7 +101470,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -101480,14 +101480,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.0625,
@@ -104214,7 +104214,7 @@
        "wave_max": 1.12,
        "wind_min_kmh": 8.1,
        "wind_max_kmh": 12.7,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -107305,7 +107305,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 32.0625,
     "cell_lon": 34.75,
     "dist_km": 2.2,
@@ -107323,7 +107323,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -107333,14 +107333,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.0625,
@@ -110067,7 +110067,7 @@
        "wave_max": 1.12,
        "wind_min_kmh": 10.8,
        "wind_max_kmh": 15.3,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -113158,7 +113158,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 31.979166,
     "cell_lon": 34.708336,
     "dist_km": 1.5,
@@ -113176,7 +113176,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -113186,14 +113186,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.979166,
@@ -115920,7 +115920,7 @@
        "wave_max": 1.1,
        "wind_min_kmh": 12.5,
        "wind_max_kmh": 17.8,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -119011,7 +119011,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 31.9375,
     "cell_lon": 34.666668,
     "dist_km": 3.4,
@@ -119029,7 +119029,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -119039,14 +119039,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.9375,
@@ -121773,7 +121773,7 @@
        "wave_max": 1.13,
        "wind_min_kmh": 15.3,
        "wind_max_kmh": 17.9,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -124864,7 +124864,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 31.8125,
     "cell_lon": 34.625,
     "dist_km": 1.6,
@@ -124882,7 +124882,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -124892,14 +124892,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.8125,
@@ -127626,7 +127626,7 @@
        "wave_max": 1.01,
        "wind_min_kmh": 8.9,
        "wind_max_kmh": 14.4,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -130717,7 +130717,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 31.729166,
     "cell_lon": 34.583336,
     "dist_km": 2.4,
@@ -130735,7 +130735,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -130745,14 +130745,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.729166,
@@ -133479,7 +133479,7 @@
        "wave_max": 0.94,
        "wind_min_kmh": 9.1,
        "wind_max_kmh": 14.4,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -136570,7 +136570,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 31.6875,
     "cell_lon": 34.541668,
     "dist_km": 3.2,
@@ -136588,7 +136588,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -136598,14 +136598,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.6875,
@@ -139332,7 +139332,7 @@
        "wave_max": 0.93,
        "wind_min_kmh": 8.3,
        "wind_max_kmh": 14.3,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
@@ -142423,7 +142423,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-13T16:24:29+02:00",
+    "retrieved_at": "2026-12-13T18:19:08+02:00",
     "cell_lat": 31.645834,
     "cell_lon": 34.5,
     "dist_km": 3.7,
@@ -142441,7 +142441,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-13T16:24:29+02:00",
+      "checked_at": "2026-12-13T18:19:08+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -142451,14 +142451,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-13T16:24:29+02:00",
+     "checked_at": "2026-12-13T18:19:08+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-13T02:25:35.809Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-13T14:24:47.490Z",
+    "comparison_retrieved_at": "2026-12-13T16:19:48.606Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.645834,
@@ -145185,7 +145185,7 @@
        "wave_max": 0.92,
        "wind_min_kmh": 7.6,
        "wind_max_kmh": 13.2,
-       "past": false
+       "past": true
       },
       {
        "from": "18:00",
