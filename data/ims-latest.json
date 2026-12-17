@@ -1,32 +1,34 @@
 {
  "available": true,
- "issued_at": "2026-12-17 00:02:00",
+ "issued_at": "2026-12-17 16:21:00",
+ "checked_at": "2026-12-17T14:39:48.653110+00:00",
+ "source_url": "https://ims.gov.il/he/coasts",
  "regions": {
   "north": {
    "name_he": "חוף צפון",
    "slots": [
     {
-     "valid_from": "2026-12-17 08:00:00",
-     "valid_to": "2026-12-17 20:00:00",
-     "sea_temp": 21,
-     "wind_dir_from": 225,
-     "wind_dir_to": 315,
-     "wind_speed_from": 15,
-     "wind_speed_to": 40,
-     "wave_from_cm": 100,
-     "wave_to_cm": 240,
-     "sea_state_he": "גלי עד גבה גלים"
-    },
-    {
      "valid_from": "2026-12-17 20:00:00",
      "valid_to": "2026-12-18 08:00:00",
-     "sea_temp": 21,
-     "wind_dir_from": 315,
-     "wind_dir_to": 225,
-     "wind_speed_from": 10,
-     "wind_speed_to": 35,
-     "wave_from_cm": 120,
-     "wave_to_cm": 240,
+     "wave_from_cm": 140.0,
+     "wave_to_cm": 220.0,
+     "wind_speed_from": 10.0,
+     "wind_speed_to": 35.0,
+     "wind_dir_from": 315.0,
+     "wind_dir_to": 225.0,
+     "sea_temp": 20.0,
+     "sea_state_he": "גבה גלים"
+    },
+    {
+     "valid_from": "2026-12-18 08:00:00",
+     "valid_to": "2026-12-18 20:00:00",
+     "wave_from_cm": 120.0,
+     "wave_to_cm": 160.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 25.0,
+     "wind_dir_from": 315.0,
+     "wind_dir_to": null,
+     "sea_temp": 20.0,
      "sea_state_he": "גבה גלים"
     }
    ]
@@ -35,27 +37,27 @@
    "name_he": "חוף מרכז",
    "slots": [
     {
-     "valid_from": "2026-12-17 08:00:00",
-     "valid_to": "2026-12-17 20:00:00",
-     "sea_temp": 21,
-     "wind_dir_from": 225,
-     "wind_dir_to": 315,
-     "wind_speed_from": 15,
-     "wind_speed_to": 40,
-     "wave_from_cm": 100,
-     "wave_to_cm": 240,
-     "sea_state_he": "גלי עד גבה גלים"
-    },
-    {
      "valid_from": "2026-12-17 20:00:00",
      "valid_to": "2026-12-18 08:00:00",
-     "sea_temp": 21,
-     "wind_dir_from": 315,
-     "wind_dir_to": 225,
-     "wind_speed_from": 10,
-     "wind_speed_to": 35,
-     "wave_from_cm": 120,
-     "wave_to_cm": 240,
+     "wave_from_cm": 140.0,
+     "wave_to_cm": 220.0,
+     "wind_speed_from": 10.0,
+     "wind_speed_to": 35.0,
+     "wind_dir_from": 315.0,
+     "wind_dir_to": 225.0,
+     "sea_temp": 20.0,
+     "sea_state_he": "גבה גלים"
+    },
+    {
+     "valid_from": "2026-12-18 08:00:00",
+     "valid_to": "2026-12-18 20:00:00",
+     "wave_from_cm": 120.0,
+     "wave_to_cm": 160.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 25.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 315.0,
+     "sea_temp": 20.0,
      "sea_state_he": "גבה גלים"
     }
    ]
@@ -64,32 +66,30 @@
    "name_he": "חוף דרום",
    "slots": [
     {
-     "valid_from": "2026-12-17 08:00:00",
-     "valid_to": "2026-12-17 20:00:00",
-     "sea_temp": 21,
-     "wind_dir_from": 225,
-     "wind_dir_to": 315,
-     "wind_speed_from": 15,
-     "wind_speed_to": 40,
-     "wave_from_cm": 100,
-     "wave_to_cm": 240,
-     "sea_state_he": "גלי עד גבה גלים"
-    },
-    {
      "valid_from": "2026-12-17 20:00:00",
      "valid_to": "2026-12-18 08:00:00",
-     "sea_temp": 21,
-     "wind_dir_from": 315,
-     "wind_dir_to": 225,
-     "wind_speed_from": 10,
-     "wind_speed_to": 35,
-     "wave_from_cm": 120,
-     "wave_to_cm": 240,
+     "wave_from_cm": 140.0,
+     "wave_to_cm": 220.0,
+     "wind_speed_from": 10.0,
+     "wind_speed_to": 35.0,
+     "wind_dir_from": 315.0,
+     "wind_dir_to": 225.0,
+     "sea_temp": 20.0,
+     "sea_state_he": "גבה גלים"
+    },
+    {
+     "valid_from": "2026-12-18 08:00:00",
+     "valid_to": "2026-12-18 20:00:00",
+     "wave_from_cm": 120.0,
+     "wave_to_cm": 160.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 25.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 315.0,
+     "sea_temp": 20.0,
      "sea_state_he": "גבה גלים"
     }
    ]
   }
- },
- "checked_at": "2026-12-17T13:59:36.117Z",
- "source_url": "https://ims.gov.il/he/coasts"
+ }
 }
