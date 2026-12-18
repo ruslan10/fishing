@@ -1,6 +1,13 @@
 {
  "issues": [
   {
+   "issue_id": "2026-12-18T04-02-23-537f2f",
+   "file": "issues/2026-12-18T04-02-23-537f2f.json",
+   "issued_at_local": "2026-12-18T04:02:23",
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-24"
+  },
+  {
    "issue_id": "2026-12-18T01-01-59-b7aa8e",
    "file": "issues/2026-12-18T01-01-59-b7aa8e.json",
    "issued_at_local": "2026-12-18T01:01:59",
