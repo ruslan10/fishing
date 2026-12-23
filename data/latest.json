@@ -491,7 +491,7 @@
   ]
  },
  "environment_history": {
-  "retrieved_at": "2026-12-23T13:26:35.523520+02:00",
+  "retrieved_at": "2026-12-23T13:37:06.414338+02:00",
   "date": "2026-12-23",
   "cutoff": "2026-12-23T00:00:00+02:00",
   "source_kind": "modeled_recent_past_not_observations",
@@ -36953,9 +36953,9 @@
    "wave_cm": "<50;50..100;>100..<200;200..300;>300",
    "wind_kmh": "<12;12..<20;20..<29;29..<50;>=50"
   },
-  "issue_id": "2026-12-23T13-26-40-297d7d",
-  "issued_at_local": "2026-12-23T13:26:40",
-  "issued_at_utc": "2026-12-23T11:26:40.092Z",
+  "issue_id": "2026-12-23T13-37-08-4182a5",
+  "issued_at_local": "2026-12-23T13:37:08",
+  "issued_at_utc": "2026-12-23T11:37:08.882Z",
   "timezone": "Asia/Jerusalem",
   "valid_from": "2026-12-23",
   "valid_to": "2026-12-29",
@@ -36967,10 +36967,10 @@
     "ncep_gfswave025"
    ],
    "spread": "largest simultaneous hourly spread, never a calibrated confidence interval",
-   "copernicus_retrieved_at": "2026-12-23T13:26:23+02:00",
+   "copernicus_retrieved_at": "2026-12-23T13:36:30+02:00",
    "copernicus_provider_status": {
     "state": "not_updating",
-    "checked_at": "2026-12-23T13:26:23+02:00",
+    "checked_at": "2026-12-23T13:36:30+02:00",
     "affected_after_utc": null,
     "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
     "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -37060,7 +37060,7 @@
   },
   "scoring_note_he": "כרטיסי הדגים איכותניים בלבד, בהיקף דיג ז'ירז'ור מהחוף - ללא ציון התאמה מספרי: אין מקור מאומת לספי עונה/שעות/גלים/רוח/טמפרטורה למין. צבע הגלים וצבע הרוח המתמשכת מוצגים בנפרד, לפי השיא היומי או בטווח השעות. עמודת התנאים מחזירה את ציון ההשוואה הניסיוני המקורי 0–100, המחושב מממוצעי החלון ומשבים, בנפרד מסולם הצבעים של המדידות. הסולם מקומי וניסיוני, לא תחזית תפיסה ולא דירוג בטיחות.",
   "stale_beaches": [],
-  "issue_file": "issues/2026-12-23T13-26-40-297d7d.json"
+  "issue_file": "issues/2026-12-23T13-37-08-4182a5.json"
  },
  "beaches": [
   {
@@ -37069,7 +37069,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 33.0625,
     "cell_lon": 35.083336,
     "dist_km": 1.9,
@@ -37087,7 +37087,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -37097,14 +37097,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 33.0625,
@@ -41119,7 +41119,7 @@
      "pressure_min": 1017,
      "pressure_max": 1018.9,
      "salinity_min": 39.36,
-     "salinity_max": 39.4,
+     "salinity_max": 39.39,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -42094,8 +42094,8 @@
      "air_temp_max": 18.4,
      "pressure_min": 1015.7,
      "pressure_max": 1019.8,
-     "salinity_min": 39.29,
-     "salinity_max": 39.35,
+     "salinity_min": 39.36,
+     "salinity_max": 39.38,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -42584,8 +42584,8 @@
      "air_temp_max": 18.3,
      "pressure_min": 1020.1,
      "pressure_max": 1022.5,
-     "salinity_min": 39.31,
-     "salinity_max": 39.32,
+     "salinity_min": 39.38,
+     "salinity_max": 39.39,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -42926,7 +42926,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 33.020832,
     "cell_lon": 35.083336,
     "dist_km": 1.9,
@@ -42944,7 +42944,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -42954,14 +42954,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 33.020832,
@@ -45505,8 +45505,8 @@
      "air_temp_max": 25.1,
      "pressure_min": 1018.5,
      "pressure_max": 1020.7,
-     "salinity_min": 39.44,
-     "salinity_max": 39.44,
+     "salinity_min": 39.43,
+     "salinity_max": 39.43,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -45996,7 +45996,7 @@
      "pressure_min": 1016.1,
      "pressure_max": 1018.3,
      "salinity_min": 39.43,
-     "salinity_max": 39.44,
+     "salinity_max": 39.43,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -46975,7 +46975,7 @@
      "air_temp_max": 19.2,
      "pressure_min": 1017,
      "pressure_max": 1018.9,
-     "salinity_min": 39.46,
+     "salinity_min": 39.45,
      "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -47465,7 +47465,7 @@
      "air_temp_max": 20.3,
      "pressure_min": 1014.3,
      "pressure_max": 1017.2,
-     "salinity_min": 39.44,
+     "salinity_min": 39.42,
      "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -47951,7 +47951,7 @@
      "air_temp_max": 18.4,
      "pressure_min": 1015.7,
      "pressure_max": 1019.8,
-     "salinity_min": 39.34,
+     "salinity_min": 39.42,
      "salinity_max": 39.43,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -48441,8 +48441,8 @@
      "air_temp_max": 18.3,
      "pressure_min": 1020.1,
      "pressure_max": 1022.5,
-     "salinity_min": 39.31,
-     "salinity_max": 39.34,
+     "salinity_min": 39.39,
+     "salinity_max": 39.43,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -48783,7 +48783,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.9375,
     "cell_lon": 35.041668,
     "dist_km": 4.2,
@@ -48801,7 +48801,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -48811,14 +48811,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.9375,
@@ -51363,7 +51363,7 @@
      "pressure_min": 1018.5,
      "pressure_max": 1021.1,
      "salinity_min": 39.38,
-     "salinity_max": 39.41,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -52343,7 +52343,7 @@
      "pressure_min": 1014.9,
      "pressure_max": 1017.3,
      "salinity_min": 39.37,
-     "salinity_max": 39.39,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -52833,7 +52833,7 @@
      "pressure_min": 1017,
      "pressure_max": 1018.9,
      "salinity_min": 39.39,
-     "salinity_max": 39.39,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -53322,8 +53322,8 @@
      "air_temp_max": 21,
      "pressure_min": 1014.2,
      "pressure_max": 1017.2,
-     "salinity_min": 39.38,
-     "salinity_max": 39.39,
+     "salinity_min": 39.39,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -53808,8 +53808,8 @@
      "air_temp_max": 18.4,
      "pressure_min": 1015.7,
      "pressure_max": 1019.8,
-     "salinity_min": 39.32,
-     "salinity_max": 39.39,
+     "salinity_min": 39.4,
+     "salinity_max": 39.42,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -54298,8 +54298,8 @@
      "air_temp_max": 18.3,
      "pressure_min": 1020.1,
      "pressure_max": 1022.5,
-     "salinity_min": 39.33,
-     "salinity_max": 39.34,
+     "salinity_min": 39.39,
+     "salinity_max": 39.42,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -54640,7 +54640,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.854168,
     "cell_lon": 34.958336,
     "dist_km": 3.2,
@@ -54658,7 +54658,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -54668,14 +54668,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.854168,
@@ -57220,7 +57220,7 @@
      "pressure_min": 1018.7,
      "pressure_max": 1021.6,
      "salinity_min": 39.43,
-     "salinity_max": 39.46,
+     "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -57710,7 +57710,7 @@
      "pressure_min": 1016.7,
      "pressure_max": 1019.5,
      "salinity_min": 39.44,
-     "salinity_max": 39.46,
+     "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -58689,7 +58689,7 @@
      "air_temp_max": 17.7,
      "pressure_min": 1017.1,
      "pressure_max": 1018.9,
-     "salinity_min": 39.42,
+     "salinity_min": 39.43,
      "salinity_max": 39.44,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -59665,8 +59665,8 @@
      "air_temp_max": 17.4,
      "pressure_min": 1015.6,
      "pressure_max": 1020,
-     "salinity_min": 39.33,
-     "salinity_max": 39.39,
+     "salinity_min": 39.36,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -60155,8 +60155,8 @@
      "air_temp_max": 16.9,
      "pressure_min": 1020.4,
      "pressure_max": 1022.6,
-     "salinity_min": 39.32,
-     "salinity_max": 39.35,
+     "salinity_min": 39.35,
+     "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -60497,7 +60497,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.729168,
     "cell_lon": 34.916668,
     "dist_km": 3,
@@ -60515,7 +60515,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -60525,14 +60525,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.729168,
@@ -63567,7 +63567,7 @@
      "pressure_min": 1016.1,
      "pressure_max": 1018.4,
      "salinity_min": 39.46,
-     "salinity_max": 39.47,
+     "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -64056,7 +64056,7 @@
      "air_temp_max": 26,
      "pressure_min": 1014.9,
      "pressure_max": 1017.3,
-     "salinity_min": 39.47,
+     "salinity_min": 39.46,
      "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -64546,7 +64546,7 @@
      "air_temp_max": 19.5,
      "pressure_min": 1017.1,
      "pressure_max": 1018.9,
-     "salinity_min": 39.44,
+     "salinity_min": 39.41,
      "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -65036,8 +65036,8 @@
      "air_temp_max": 20.6,
      "pressure_min": 1014.2,
      "pressure_max": 1017.1,
-     "salinity_min": 39.41,
-     "salinity_max": 39.43,
+     "salinity_min": 39.4,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -65522,7 +65522,7 @@
      "air_temp_max": 18.4,
      "pressure_min": 1015.6,
      "pressure_max": 1020,
-     "salinity_min": 39.34,
+     "salinity_min": 39.4,
      "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -66012,8 +66012,8 @@
      "air_temp_max": 17.9,
      "pressure_min": 1020.4,
      "pressure_max": 1022.6,
-     "salinity_min": 39.34,
-     "salinity_max": 39.35,
+     "salinity_min": 39.39,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -66354,7 +66354,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.604168,
     "cell_lon": 34.875,
     "dist_km": 4,
@@ -66372,7 +66372,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -66382,14 +66382,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.604168,
@@ -68933,7 +68933,7 @@
      "air_temp_max": 21.9,
      "pressure_min": 1018,
      "pressure_max": 1021.1,
-     "salinity_min": 39.44,
+     "salinity_min": 39.43,
      "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -69423,7 +69423,7 @@
      "air_temp_max": 24,
      "pressure_min": 1016.2,
      "pressure_max": 1018.8,
-     "salinity_min": 39.4,
+     "salinity_min": 39.41,
      "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -69914,7 +69914,7 @@
      "pressure_min": 1015.1,
      "pressure_max": 1017.4,
      "salinity_min": 39.39,
-     "salinity_max": 39.4,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -70894,7 +70894,7 @@
      "pressure_min": 1014.2,
      "pressure_max": 1017.2,
      "salinity_min": 39.39,
-     "salinity_max": 39.39,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -71379,8 +71379,8 @@
      "air_temp_max": 18.1,
      "pressure_min": 1015.7,
      "pressure_max": 1020.1,
-     "salinity_min": 39.38,
-     "salinity_max": 39.39,
+     "salinity_min": 39.39,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -71869,8 +71869,8 @@
      "air_temp_max": 17.8,
      "pressure_min": 1020.4,
      "pressure_max": 1022.6,
-     "salinity_min": 39.36,
-     "salinity_max": 39.38,
+     "salinity_min": 39.29,
+     "salinity_max": 39.39,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -72211,7 +72211,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.520832,
     "cell_lon": 34.875,
     "dist_km": 2.9,
@@ -72229,7 +72229,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -72239,14 +72239,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.520832,
@@ -75281,7 +75281,7 @@
      "pressure_min": 1016.2,
      "pressure_max": 1018.6,
      "salinity_min": 39.45,
-     "salinity_max": 39.46,
+     "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -75770,8 +75770,8 @@
      "air_temp_max": 26.2,
      "pressure_min": 1015,
      "pressure_max": 1017.4,
-     "salinity_min": 39.46,
-     "salinity_max": 39.47,
+     "salinity_min": 39.47,
+     "salinity_max": 39.48,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -76261,7 +76261,7 @@
      "pressure_min": 1017,
      "pressure_max": 1018.8,
      "salinity_min": 39.44,
-     "salinity_max": 39.46,
+     "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -77236,7 +77236,7 @@
      "air_temp_max": 18.1,
      "pressure_min": 1015.8,
      "pressure_max": 1020.2,
-     "salinity_min": 39.36,
+     "salinity_min": 39.39,
      "salinity_max": 39.43,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -77726,8 +77726,8 @@
      "air_temp_max": 18.5,
      "pressure_min": 1020.5,
      "pressure_max": 1022.5,
-     "salinity_min": 39.34,
-     "salinity_max": 39.36,
+     "salinity_min": 39.29,
+     "salinity_max": 39.38,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -78068,7 +78068,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.4375,
     "cell_lon": 34.833336,
     "dist_km": 4.2,
@@ -78086,7 +78086,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -78096,14 +78096,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.4375,
@@ -81137,7 +81137,7 @@
      "air_temp_max": 24.4,
      "pressure_min": 1016.2,
      "pressure_max": 1018.6,
-     "salinity_min": 39.45,
+     "salinity_min": 39.46,
      "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -81628,7 +81628,7 @@
      "pressure_min": 1015,
      "pressure_max": 1017.4,
      "salinity_min": 39.4,
-     "salinity_max": 39.45,
+     "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -82117,8 +82117,8 @@
      "air_temp_max": 19.8,
      "pressure_min": 1017,
      "pressure_max": 1018.8,
-     "salinity_min": 39.35,
-     "salinity_max": 39.39,
+     "salinity_min": 39.36,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -83093,8 +83093,8 @@
      "air_temp_max": 18.1,
      "pressure_min": 1015.8,
      "pressure_max": 1020.2,
-     "salinity_min": 39.35,
-     "salinity_max": 39.39,
+     "salinity_min": 39.29,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -83583,8 +83583,8 @@
      "air_temp_max": 18.5,
      "pressure_min": 1020.5,
      "pressure_max": 1022.5,
-     "salinity_min": 39.3,
-     "salinity_max": 39.34,
+     "salinity_min": 39.26,
+     "salinity_max": 39.3,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -83925,7 +83925,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.395832,
     "cell_lon": 34.833336,
     "dist_km": 3.8,
@@ -83943,7 +83943,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -83953,14 +83953,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.395832,
@@ -86504,7 +86504,7 @@
      "air_temp_max": 23,
      "pressure_min": 1017.8,
      "pressure_max": 1020.8,
-     "salinity_min": 39.46,
+     "salinity_min": 39.45,
      "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -87974,7 +87974,7 @@
      "air_temp_max": 19.8,
      "pressure_min": 1017,
      "pressure_max": 1018.8,
-     "salinity_min": 39.43,
+     "salinity_min": 39.4,
      "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -88464,8 +88464,8 @@
      "air_temp_max": 21,
      "pressure_min": 1014.1,
      "pressure_max": 1017.2,
-     "salinity_min": 39.36,
-     "salinity_max": 39.43,
+     "salinity_min": 39.39,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -88950,8 +88950,8 @@
      "air_temp_max": 18,
      "pressure_min": 1015.9,
      "pressure_max": 1020.2,
-     "salinity_min": 39.31,
-     "salinity_max": 39.36,
+     "salinity_min": 39.3,
+     "salinity_max": 39.39,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -89441,7 +89441,7 @@
      "pressure_min": 1020.5,
      "pressure_max": 1022.5,
      "salinity_min": 39.29,
-     "salinity_max": 39.31,
+     "salinity_max": 39.32,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -89782,7 +89782,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.354168,
     "cell_lon": 34.833336,
     "dist_km": 4.1,
@@ -89800,7 +89800,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -89810,14 +89810,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.354168,
@@ -92361,7 +92361,7 @@
      "air_temp_max": 23.1,
      "pressure_min": 1017.6,
      "pressure_max": 1020.7,
-     "salinity_min": 39.45,
+     "salinity_min": 39.44,
      "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -93341,8 +93341,8 @@
      "air_temp_max": 24.1,
      "pressure_min": 1015,
      "pressure_max": 1017.4,
-     "salinity_min": 39.44,
-     "salinity_max": 39.45,
+     "salinity_min": 39.45,
+     "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -93831,8 +93831,8 @@
      "air_temp_max": 19.4,
      "pressure_min": 1017,
      "pressure_max": 1018.8,
-     "salinity_min": 39.35,
-     "salinity_max": 39.44,
+     "salinity_min": 39.45,
+     "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -94321,8 +94321,8 @@
      "air_temp_max": 19.8,
      "pressure_min": 1014.2,
      "pressure_max": 1017.2,
-     "salinity_min": 39.33,
-     "salinity_max": 39.35,
+     "salinity_min": 39.34,
+     "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -94807,8 +94807,8 @@
      "air_temp_max": 17.6,
      "pressure_min": 1015.9,
      "pressure_max": 1020.2,
-     "salinity_min": 39.32,
-     "salinity_max": 39.34,
+     "salinity_min": 39.34,
+     "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -95297,8 +95297,8 @@
      "air_temp_max": 17.6,
      "pressure_min": 1020.6,
      "pressure_max": 1022.5,
-     "salinity_min": 39.32,
-     "salinity_max": 39.32,
+     "salinity_min": 39.33,
+     "salinity_max": 39.35,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -95639,7 +95639,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.1875,
     "cell_lon": 34.791668,
     "dist_km": 2.5,
@@ -95657,7 +95657,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -95667,14 +95667,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.1875,
@@ -98219,7 +98219,7 @@
      "pressure_min": 1017.6,
      "pressure_max": 1020.7,
      "salinity_min": 39.46,
-     "salinity_max": 39.47,
+     "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -99688,7 +99688,7 @@
      "air_temp_max": 19.7,
      "pressure_min": 1017,
      "pressure_max": 1018.9,
-     "salinity_min": 39.46,
+     "salinity_min": 39.45,
      "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -100178,8 +100178,8 @@
      "air_temp_max": 20.5,
      "pressure_min": 1014.3,
      "pressure_max": 1017.2,
-     "salinity_min": 39.45,
-     "salinity_max": 39.46,
+     "salinity_min": 39.41,
+     "salinity_max": 39.45,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -100664,8 +100664,8 @@
      "air_temp_max": 18.2,
      "pressure_min": 1016.1,
      "pressure_max": 1020.5,
-     "salinity_min": 39.39,
-     "salinity_max": 39.45,
+     "salinity_min": 39.38,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -101496,7 +101496,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.0625,
     "cell_lon": 34.75,
     "dist_km": 2.4,
@@ -101514,7 +101514,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -101524,14 +101524,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.0625,
@@ -105546,7 +105546,7 @@
      "pressure_min": 1017,
      "pressure_max": 1018.9,
      "salinity_min": 39.45,
-     "salinity_max": 39.45,
+     "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -106035,7 +106035,7 @@
      "air_temp_max": 21.1,
      "pressure_min": 1014.3,
      "pressure_max": 1017.1,
-     "salinity_min": 39.45,
+     "salinity_min": 39.46,
      "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -106521,8 +106521,8 @@
      "air_temp_max": 18.2,
      "pressure_min": 1016.3,
      "pressure_max": 1020.5,
-     "salinity_min": 39.45,
-     "salinity_max": 39.46,
+     "salinity_min": 39.42,
+     "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -107012,7 +107012,7 @@
      "pressure_min": 1020.8,
      "pressure_max": 1022.6,
      "salinity_min": 39.38,
-     "salinity_max": 39.45,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -107353,7 +107353,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 32.0625,
     "cell_lon": 34.75,
     "dist_km": 2.2,
@@ -107371,7 +107371,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -107381,14 +107381,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.0625,
@@ -111403,7 +111403,7 @@
      "pressure_min": 1017,
      "pressure_max": 1018.9,
      "salinity_min": 39.45,
-     "salinity_max": 39.45,
+     "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -111892,7 +111892,7 @@
      "air_temp_max": 20.5,
      "pressure_min": 1014.3,
      "pressure_max": 1017,
-     "salinity_min": 39.45,
+     "salinity_min": 39.46,
      "salinity_max": 39.46,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -112378,8 +112378,8 @@
      "air_temp_max": 17.8,
      "pressure_min": 1016.2,
      "pressure_max": 1020.5,
-     "salinity_min": 39.45,
-     "salinity_max": 39.46,
+     "salinity_min": 39.42,
+     "salinity_max": 39.47,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -112869,7 +112869,7 @@
      "pressure_min": 1020.8,
      "pressure_max": 1022.6,
      "salinity_min": 39.38,
-     "salinity_max": 39.45,
+     "salinity_max": 39.41,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -113210,7 +113210,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 31.979166,
     "cell_lon": 34.708336,
     "dist_km": 1.5,
@@ -113228,7 +113228,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -113238,14 +113238,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.979166,
@@ -115789,7 +115789,7 @@
      "air_temp_max": 22.4,
      "pressure_min": 1017.4,
      "pressure_max": 1020.7,
-     "salinity_min": 39.43,
+     "salinity_min": 39.42,
      "salinity_max": 39.43,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -118235,7 +118235,7 @@
      "air_temp_max": 17.8,
      "pressure_min": 1016.3,
      "pressure_max": 1020.5,
-     "salinity_min": 39.43,
+     "salinity_min": 39.4,
      "salinity_max": 39.44,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -118725,8 +118725,8 @@
      "air_temp_max": 17.9,
      "pressure_min": 1020.8,
      "pressure_max": 1022.6,
-     "salinity_min": 39.39,
-     "salinity_max": 39.43,
+     "salinity_min": 39.34,
+     "salinity_max": 39.4,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -119067,7 +119067,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 31.9375,
     "cell_lon": 34.666668,
     "dist_km": 3.4,
@@ -119085,7 +119085,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -119095,14 +119095,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.9375,
@@ -121646,7 +121646,7 @@
      "air_temp_max": 21.4,
      "pressure_min": 1017.4,
      "pressure_max": 1020.7,
-     "salinity_min": 39.33,
+     "salinity_min": 39.32,
      "salinity_max": 39.35,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -122137,7 +122137,7 @@
      "pressure_min": 1016,
      "pressure_max": 1018.2,
      "salinity_min": 39.35,
-     "salinity_max": 39.37,
+     "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -122626,8 +122626,8 @@
      "air_temp_max": 23,
      "pressure_min": 1014.9,
      "pressure_max": 1017.6,
-     "salinity_min": 39.37,
-     "salinity_max": 39.39,
+     "salinity_min": 39.36,
+     "salinity_max": 39.38,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -123117,7 +123117,7 @@
      "pressure_min": 1017,
      "pressure_max": 1018.8,
      "salinity_min": 39.38,
-     "salinity_max": 39.39,
+     "salinity_max": 39.38,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -123606,7 +123606,7 @@
      "air_temp_max": 19.8,
      "pressure_min": 1014.3,
      "pressure_max": 1017,
-     "salinity_min": 39.38,
+     "salinity_min": 39.37,
      "salinity_max": 39.38,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -124092,7 +124092,7 @@
      "air_temp_max": 17.8,
      "pressure_min": 1016.3,
      "pressure_max": 1020.7,
-     "salinity_min": 39.37,
+     "salinity_min": 39.36,
      "salinity_max": 39.38,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -124582,8 +124582,8 @@
      "air_temp_max": 18,
      "pressure_min": 1021,
      "pressure_max": 1022.7,
-     "salinity_min": 39.35,
-     "salinity_max": 39.37,
+     "salinity_min": 39.34,
+     "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -124924,7 +124924,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 31.8125,
     "cell_lon": 34.625,
     "dist_km": 1.6,
@@ -124942,7 +124942,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -124952,14 +124952,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.8125,
@@ -129463,7 +129463,7 @@
      "air_temp_max": 20.6,
      "pressure_min": 1014.4,
      "pressure_max": 1017,
-     "salinity_min": 39.37,
+     "salinity_min": 39.36,
      "salinity_max": 39.37,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -129949,7 +129949,7 @@
      "air_temp_max": 17.8,
      "pressure_min": 1016.6,
      "pressure_max": 1020.7,
-     "salinity_min": 39.37,
+     "salinity_min": 39.36,
      "salinity_max": 39.38,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -130439,8 +130439,8 @@
      "air_temp_max": 18,
      "pressure_min": 1021,
      "pressure_max": 1022.7,
-     "salinity_min": 39.33,
-     "salinity_max": 39.37,
+     "salinity_min": 39.3,
+     "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -130781,7 +130781,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 31.729166,
     "cell_lon": 34.583336,
     "dist_km": 2.4,
@@ -130799,7 +130799,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -130809,14 +130809,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.729166,
@@ -133850,7 +133850,7 @@
      "air_temp_max": 23.6,
      "pressure_min": 1016.1,
      "pressure_max": 1018.3,
-     "salinity_min": 39.37,
+     "salinity_min": 39.36,
      "salinity_max": 39.37,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -134830,7 +134830,7 @@
      "air_temp_max": 20.2,
      "pressure_min": 1017,
      "pressure_max": 1018.9,
-     "salinity_min": 39.35,
+     "salinity_min": 39.34,
      "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -135320,8 +135320,8 @@
      "air_temp_max": 20.6,
      "pressure_min": 1014.4,
      "pressure_max": 1017,
-     "salinity_min": 39.35,
-     "salinity_max": 39.35,
+     "salinity_min": 39.34,
+     "salinity_max": 39.34,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -135806,8 +135806,8 @@
      "air_temp_max": 17.9,
      "pressure_min": 1016.6,
      "pressure_max": 1020.8,
-     "salinity_min": 39.35,
-     "salinity_max": 39.36,
+     "salinity_min": 39.33,
+     "salinity_max": 39.35,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -136296,8 +136296,8 @@
      "air_temp_max": 17.9,
      "pressure_min": 1021.1,
      "pressure_max": 1022.8,
-     "salinity_min": 39.31,
-     "salinity_max": 39.35,
+     "salinity_min": 39.28,
+     "salinity_max": 39.33,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -136638,7 +136638,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 31.6875,
     "cell_lon": 34.541668,
     "dist_km": 3.2,
@@ -136656,7 +136656,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -136666,14 +136666,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.6875,
@@ -139708,7 +139708,7 @@
      "pressure_min": 1016,
      "pressure_max": 1018.2,
      "salinity_min": 39.35,
-     "salinity_max": 39.36,
+     "salinity_max": 39.35,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -140688,7 +140688,7 @@
      "pressure_min": 1017,
      "pressure_max": 1018.9,
      "salinity_min": 39.35,
-     "salinity_max": 39.35,
+     "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -142153,7 +142153,7 @@
      "air_temp_max": 17.5,
      "pressure_min": 1021.1,
      "pressure_max": 1022.8,
-     "salinity_min": 39.34,
+     "salinity_min": 39.32,
      "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -142495,7 +142495,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2026-12-23T13:26:23+02:00",
+    "retrieved_at": "2026-12-23T13:36:30+02:00",
     "cell_lat": 31.645834,
     "cell_lon": 34.5,
     "dist_km": 3.7,
@@ -142513,7 +142513,7 @@
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
       "state": "not_updating",
-      "checked_at": "2026-12-23T13:26:23+02:00",
+      "checked_at": "2026-12-23T13:36:30+02:00",
       "affected_after_utc": null,
       "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
@@ -142523,14 +142523,14 @@
     },
     "copernicus_provider_status": {
      "state": "not_updating",
-     "checked_at": "2026-12-23T13:26:23+02:00",
+     "checked_at": "2026-12-23T13:36:30+02:00",
      "affected_after_utc": null,
      "provider_arco_updated_at": "2026-12-23T03:31:13.363Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2026-12-23T11:26:40.092Z",
+    "comparison_retrieved_at": "2026-12-23T11:37:08.882Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.645834,
@@ -145564,7 +145564,7 @@
      "air_temp_max": 24.2,
      "pressure_min": 1015.9,
      "pressure_max": 1018.2,
-     "salinity_min": 39.36,
+     "salinity_min": 39.35,
      "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
@@ -147035,7 +147035,7 @@
      "pressure_min": 1014.5,
      "pressure_max": 1016.9,
      "salinity_min": 39.35,
-     "salinity_max": 39.35,
+     "salinity_max": 39.36,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
@@ -148010,8 +148010,8 @@
      "air_temp_max": 17.7,
      "pressure_min": 1021.1,
      "pressure_max": 1022.8,
-     "salinity_min": 39.33,
-     "salinity_max": 39.36,
+     "salinity_min": 39.31,
+     "salinity_max": 39.35,
      "salinity_hours_valid": 24,
      "salinity_hours_in_axis": 24,
      "windows": [
