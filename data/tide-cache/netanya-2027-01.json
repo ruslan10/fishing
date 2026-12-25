@@ -1,0 +1,553 @@
+{
+ "source_url": "https://www.thetidechart.com/il/central-district/netanya",
+ "source_place": "Netanya",
+ "lat": 32.33291,
+ "lon": 34.85992,
+ "reference_distance_km": 1.7,
+ "timezone": "Asia/Jerusalem",
+ "model": "FES2022",
+ "kind": "astronomical_prediction",
+ "retrieved_at": "2026-12-25T23:52:24.357558+00:00",
+ "acquisition_url": "https://www.thetidechart.com/il/central-district/netanya/month/2027-01?v=3",
+ "month": "2027-01",
+ "days": {
+  "2027-01-01": [
+   {
+    "type": "high",
+    "time": "04:48"
+   },
+   {
+    "type": "low",
+    "time": "10:44"
+   },
+   {
+    "type": "high",
+    "time": "17:30"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "type": "low",
+    "time": "00:25"
+   },
+   {
+    "type": "high",
+    "time": "06:28"
+   },
+   {
+    "type": "low",
+    "time": "12:06"
+   },
+   {
+    "type": "high",
+    "time": "18:39"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "type": "low",
+    "time": "01:33"
+   },
+   {
+    "type": "high",
+    "time": "07:39"
+   },
+   {
+    "type": "low",
+    "time": "13:12"
+   },
+   {
+    "type": "high",
+    "time": "19:33"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "type": "low",
+    "time": "02:21"
+   },
+   {
+    "type": "high",
+    "time": "08:26"
+   },
+   {
+    "type": "low",
+    "time": "14:02"
+   },
+   {
+    "type": "high",
+    "time": "20:16"
+   }
+  ],
+  "2027-01-05": [
+   {
+    "type": "low",
+    "time": "02:58"
+   },
+   {
+    "type": "high",
+    "time": "09:03"
+   },
+   {
+    "type": "low",
+    "time": "14:41"
+   },
+   {
+    "type": "high",
+    "time": "20:52"
+   }
+  ],
+  "2027-01-06": [
+   {
+    "type": "low",
+    "time": "03:31"
+   },
+   {
+    "type": "high",
+    "time": "09:34"
+   },
+   {
+    "type": "low",
+    "time": "15:15"
+   },
+   {
+    "type": "high",
+    "time": "21:25"
+   }
+  ],
+  "2027-01-07": [
+   {
+    "type": "low",
+    "time": "04:01"
+   },
+   {
+    "type": "high",
+    "time": "10:03"
+   },
+   {
+    "type": "low",
+    "time": "15:46"
+   },
+   {
+    "type": "high",
+    "time": "21:56"
+   }
+  ],
+  "2027-01-08": [
+   {
+    "type": "low",
+    "time": "04:29"
+   },
+   {
+    "type": "high",
+    "time": "10:30"
+   },
+   {
+    "type": "low",
+    "time": "16:16"
+   },
+   {
+    "type": "high",
+    "time": "22:26"
+   }
+  ],
+  "2027-01-09": [
+   {
+    "type": "low",
+    "time": "04:57"
+   },
+   {
+    "type": "high",
+    "time": "10:58"
+   },
+   {
+    "type": "low",
+    "time": "16:46"
+   },
+   {
+    "type": "high",
+    "time": "22:55"
+   }
+  ],
+  "2027-01-10": [
+   {
+    "type": "low",
+    "time": "05:25"
+   },
+   {
+    "type": "high",
+    "time": "11:26"
+   },
+   {
+    "type": "low",
+    "time": "17:17"
+   },
+   {
+    "type": "high",
+    "time": "23:24"
+   }
+  ],
+  "2027-01-11": [
+   {
+    "type": "low",
+    "time": "05:53"
+   },
+   {
+    "type": "high",
+    "time": "11:55"
+   },
+   {
+    "type": "low",
+    "time": "17:49"
+   },
+   {
+    "type": "high",
+    "time": "23:55"
+   }
+  ],
+  "2027-01-12": [
+   {
+    "type": "low",
+    "time": "06:21"
+   },
+   {
+    "type": "high",
+    "time": "12:27"
+   },
+   {
+    "type": "low",
+    "time": "18:24"
+   }
+  ],
+  "2027-01-13": [
+   {
+    "type": "high",
+    "time": "00:28"
+   },
+   {
+    "type": "low",
+    "time": "06:52"
+   },
+   {
+    "type": "high",
+    "time": "13:02"
+   },
+   {
+    "type": "low",
+    "time": "19:04"
+   }
+  ],
+  "2027-01-14": [
+   {
+    "type": "high",
+    "time": "01:05"
+   },
+   {
+    "type": "low",
+    "time": "07:26"
+   },
+   {
+    "type": "high",
+    "time": "13:43"
+   },
+   {
+    "type": "low",
+    "time": "19:53"
+   }
+  ],
+  "2027-01-15": [
+   {
+    "type": "high",
+    "time": "01:49"
+   },
+   {
+    "type": "low",
+    "time": "08:06"
+   },
+   {
+    "type": "high",
+    "time": "14:34"
+   },
+   {
+    "type": "low",
+    "time": "21:00"
+   }
+  ],
+  "2027-01-16": [
+   {
+    "type": "high",
+    "time": "02:52"
+   },
+   {
+    "type": "low",
+    "time": "09:01"
+   },
+   {
+    "type": "high",
+    "time": "15:47"
+   },
+   {
+    "type": "low",
+    "time": "22:43"
+   }
+  ],
+  "2027-01-17": [
+   {
+    "type": "high",
+    "time": "04:44"
+   },
+   {
+    "type": "low",
+    "time": "10:29"
+   },
+   {
+    "type": "high",
+    "time": "17:27"
+   }
+  ],
+  "2027-01-18": [
+   {
+    "type": "low",
+    "time": "00:40"
+   },
+   {
+    "type": "high",
+    "time": "06:55"
+   },
+   {
+    "type": "low",
+    "time": "12:21"
+   },
+   {
+    "type": "high",
+    "time": "18:57"
+   }
+  ],
+  "2027-01-19": [
+   {
+    "type": "low",
+    "time": "01:58"
+   },
+   {
+    "type": "high",
+    "time": "08:12"
+   },
+   {
+    "type": "low",
+    "time": "13:43"
+   },
+   {
+    "type": "high",
+    "time": "20:02"
+   }
+  ],
+  "2027-01-20": [
+   {
+    "type": "low",
+    "time": "02:52"
+   },
+   {
+    "type": "high",
+    "time": "09:04"
+   },
+   {
+    "type": "low",
+    "time": "14:41"
+   },
+   {
+    "type": "high",
+    "time": "20:54"
+   }
+  ],
+  "2027-01-21": [
+   {
+    "type": "low",
+    "time": "03:36"
+   },
+   {
+    "type": "high",
+    "time": "09:46"
+   },
+   {
+    "type": "low",
+    "time": "15:28"
+   },
+   {
+    "type": "high",
+    "time": "21:39"
+   }
+  ],
+  "2027-01-22": [
+   {
+    "type": "low",
+    "time": "04:17"
+   },
+   {
+    "type": "high",
+    "time": "10:24"
+   },
+   {
+    "type": "low",
+    "time": "16:10"
+   },
+   {
+    "type": "high",
+    "time": "22:20"
+   }
+  ],
+  "2027-01-23": [
+   {
+    "type": "low",
+    "time": "04:54"
+   },
+   {
+    "type": "high",
+    "time": "10:59"
+   },
+   {
+    "type": "low",
+    "time": "16:50"
+   },
+   {
+    "type": "high",
+    "time": "22:59"
+   }
+  ],
+  "2027-01-24": [
+   {
+    "type": "low",
+    "time": "05:28"
+   },
+   {
+    "type": "high",
+    "time": "11:33"
+   },
+   {
+    "type": "low",
+    "time": "17:27"
+   },
+   {
+    "type": "high",
+    "time": "23:35"
+   }
+  ],
+  "2027-01-25": [
+   {
+    "type": "low",
+    "time": "06:01"
+   },
+   {
+    "type": "high",
+    "time": "12:06"
+   },
+   {
+    "type": "low",
+    "time": "18:04"
+   }
+  ],
+  "2027-01-26": [
+   {
+    "type": "high",
+    "time": "00:10"
+   },
+   {
+    "type": "low",
+    "time": "06:31"
+   },
+   {
+    "type": "high",
+    "time": "12:38"
+   },
+   {
+    "type": "low",
+    "time": "18:41"
+   }
+  ],
+  "2027-01-27": [
+   {
+    "type": "high",
+    "time": "00:44"
+   },
+   {
+    "type": "low",
+    "time": "06:59"
+   },
+   {
+    "type": "high",
+    "time": "13:10"
+   },
+   {
+    "type": "low",
+    "time": "19:19"
+   }
+  ],
+  "2027-01-28": [
+   {
+    "type": "high",
+    "time": "01:18"
+   },
+   {
+    "type": "low",
+    "time": "07:28"
+   },
+   {
+    "type": "high",
+    "time": "13:46"
+   },
+   {
+    "type": "low",
+    "time": "20:05"
+   }
+  ],
+  "2027-01-29": [
+   {
+    "type": "high",
+    "time": "01:57"
+   },
+   {
+    "type": "low",
+    "time": "07:58"
+   },
+   {
+    "type": "high",
+    "time": "14:33"
+   },
+   {
+    "type": "low",
+    "time": "21:13"
+   }
+  ],
+  "2027-01-30": [
+   {
+    "type": "high",
+    "time": "02:57"
+   },
+   {
+    "type": "low",
+    "time": "08:41"
+   },
+   {
+    "type": "high",
+    "time": "15:53"
+   },
+   {
+    "type": "low",
+    "time": "23:34"
+   }
+  ],
+  "2027-01-31": [
+   {
+    "type": "high",
+    "time": "05:48"
+   },
+   {
+    "type": "low",
+    "time": "10:36"
+   },
+   {
+    "type": "high",
+    "time": "17:59"
+   }
+  ]
+ }
+}

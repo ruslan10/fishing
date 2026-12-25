@@ -1,0 +1,553 @@
+{
+ "source_url": "https://www.thetidechart.com/il/tel-aviv/herzliya",
+ "source_place": "Herzliya",
+ "lat": 32.16627,
+ "lon": 34.82536,
+ "reference_distance_km": 2.9,
+ "timezone": "Asia/Jerusalem",
+ "model": "FES2022",
+ "kind": "astronomical_prediction",
+ "retrieved_at": "2026-12-25T23:52:24.357558+00:00",
+ "acquisition_url": "https://www.thetidechart.com/il/tel-aviv/herzliya/month/2027-01?v=3",
+ "month": "2027-01",
+ "days": {
+  "2027-01-01": [
+   {
+    "type": "high",
+    "time": "04:49"
+   },
+   {
+    "type": "low",
+    "time": "10:45"
+   },
+   {
+    "type": "high",
+    "time": "17:31"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "type": "low",
+    "time": "00:25"
+   },
+   {
+    "type": "high",
+    "time": "06:29"
+   },
+   {
+    "type": "low",
+    "time": "12:07"
+   },
+   {
+    "type": "high",
+    "time": "18:40"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "type": "low",
+    "time": "01:34"
+   },
+   {
+    "type": "high",
+    "time": "07:39"
+   },
+   {
+    "type": "low",
+    "time": "13:13"
+   },
+   {
+    "type": "high",
+    "time": "19:33"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "type": "low",
+    "time": "02:21"
+   },
+   {
+    "type": "high",
+    "time": "08:27"
+   },
+   {
+    "type": "low",
+    "time": "14:03"
+   },
+   {
+    "type": "high",
+    "time": "20:16"
+   }
+  ],
+  "2027-01-05": [
+   {
+    "type": "low",
+    "time": "02:59"
+   },
+   {
+    "type": "high",
+    "time": "09:03"
+   },
+   {
+    "type": "low",
+    "time": "14:42"
+   },
+   {
+    "type": "high",
+    "time": "20:53"
+   }
+  ],
+  "2027-01-06": [
+   {
+    "type": "low",
+    "time": "03:31"
+   },
+   {
+    "type": "high",
+    "time": "09:35"
+   },
+   {
+    "type": "low",
+    "time": "15:16"
+   },
+   {
+    "type": "high",
+    "time": "21:26"
+   }
+  ],
+  "2027-01-07": [
+   {
+    "type": "low",
+    "time": "04:01"
+   },
+   {
+    "type": "high",
+    "time": "10:03"
+   },
+   {
+    "type": "low",
+    "time": "15:47"
+   },
+   {
+    "type": "high",
+    "time": "21:56"
+   }
+  ],
+  "2027-01-08": [
+   {
+    "type": "low",
+    "time": "04:30"
+   },
+   {
+    "type": "high",
+    "time": "10:31"
+   },
+   {
+    "type": "low",
+    "time": "16:17"
+   },
+   {
+    "type": "high",
+    "time": "22:26"
+   }
+  ],
+  "2027-01-09": [
+   {
+    "type": "low",
+    "time": "04:57"
+   },
+   {
+    "type": "high",
+    "time": "10:58"
+   },
+   {
+    "type": "low",
+    "time": "16:47"
+   },
+   {
+    "type": "high",
+    "time": "22:55"
+   }
+  ],
+  "2027-01-10": [
+   {
+    "type": "low",
+    "time": "05:25"
+   },
+   {
+    "type": "high",
+    "time": "11:26"
+   },
+   {
+    "type": "low",
+    "time": "17:17"
+   },
+   {
+    "type": "high",
+    "time": "23:25"
+   }
+  ],
+  "2027-01-11": [
+   {
+    "type": "low",
+    "time": "05:53"
+   },
+   {
+    "type": "high",
+    "time": "11:56"
+   },
+   {
+    "type": "low",
+    "time": "17:50"
+   },
+   {
+    "type": "high",
+    "time": "23:56"
+   }
+  ],
+  "2027-01-12": [
+   {
+    "type": "low",
+    "time": "06:22"
+   },
+   {
+    "type": "high",
+    "time": "12:27"
+   },
+   {
+    "type": "low",
+    "time": "18:25"
+   }
+  ],
+  "2027-01-13": [
+   {
+    "type": "high",
+    "time": "00:28"
+   },
+   {
+    "type": "low",
+    "time": "06:52"
+   },
+   {
+    "type": "high",
+    "time": "13:02"
+   },
+   {
+    "type": "low",
+    "time": "19:05"
+   }
+  ],
+  "2027-01-14": [
+   {
+    "type": "high",
+    "time": "01:05"
+   },
+   {
+    "type": "low",
+    "time": "07:26"
+   },
+   {
+    "type": "high",
+    "time": "13:43"
+   },
+   {
+    "type": "low",
+    "time": "19:54"
+   }
+  ],
+  "2027-01-15": [
+   {
+    "type": "high",
+    "time": "01:50"
+   },
+   {
+    "type": "low",
+    "time": "08:07"
+   },
+   {
+    "type": "high",
+    "time": "14:35"
+   },
+   {
+    "type": "low",
+    "time": "21:01"
+   }
+  ],
+  "2027-01-16": [
+   {
+    "type": "high",
+    "time": "02:54"
+   },
+   {
+    "type": "low",
+    "time": "09:02"
+   },
+   {
+    "type": "high",
+    "time": "15:48"
+   },
+   {
+    "type": "low",
+    "time": "22:44"
+   }
+  ],
+  "2027-01-17": [
+   {
+    "type": "high",
+    "time": "04:46"
+   },
+   {
+    "type": "low",
+    "time": "10:31"
+   },
+   {
+    "type": "high",
+    "time": "17:28"
+   }
+  ],
+  "2027-01-18": [
+   {
+    "type": "low",
+    "time": "00:41"
+   },
+   {
+    "type": "high",
+    "time": "06:56"
+   },
+   {
+    "type": "low",
+    "time": "12:23"
+   },
+   {
+    "type": "high",
+    "time": "18:58"
+   }
+  ],
+  "2027-01-19": [
+   {
+    "type": "low",
+    "time": "01:58"
+   },
+   {
+    "type": "high",
+    "time": "08:13"
+   },
+   {
+    "type": "low",
+    "time": "13:44"
+   },
+   {
+    "type": "high",
+    "time": "20:03"
+   }
+  ],
+  "2027-01-20": [
+   {
+    "type": "low",
+    "time": "02:52"
+   },
+   {
+    "type": "high",
+    "time": "09:04"
+   },
+   {
+    "type": "low",
+    "time": "14:42"
+   },
+   {
+    "type": "high",
+    "time": "20:54"
+   }
+  ],
+  "2027-01-21": [
+   {
+    "type": "low",
+    "time": "03:37"
+   },
+   {
+    "type": "high",
+    "time": "09:46"
+   },
+   {
+    "type": "low",
+    "time": "15:29"
+   },
+   {
+    "type": "high",
+    "time": "21:39"
+   }
+  ],
+  "2027-01-22": [
+   {
+    "type": "low",
+    "time": "04:17"
+   },
+   {
+    "type": "high",
+    "time": "10:24"
+   },
+   {
+    "type": "low",
+    "time": "16:11"
+   },
+   {
+    "type": "high",
+    "time": "22:20"
+   }
+  ],
+  "2027-01-23": [
+   {
+    "type": "low",
+    "time": "04:54"
+   },
+   {
+    "type": "high",
+    "time": "11:00"
+   },
+   {
+    "type": "low",
+    "time": "16:50"
+   },
+   {
+    "type": "high",
+    "time": "22:59"
+   }
+  ],
+  "2027-01-24": [
+   {
+    "type": "low",
+    "time": "05:29"
+   },
+   {
+    "type": "high",
+    "time": "11:33"
+   },
+   {
+    "type": "low",
+    "time": "17:28"
+   },
+   {
+    "type": "high",
+    "time": "23:36"
+   }
+  ],
+  "2027-01-25": [
+   {
+    "type": "low",
+    "time": "06:01"
+   },
+   {
+    "type": "high",
+    "time": "12:06"
+   },
+   {
+    "type": "low",
+    "time": "18:04"
+   }
+  ],
+  "2027-01-26": [
+   {
+    "type": "high",
+    "time": "00:10"
+   },
+   {
+    "type": "low",
+    "time": "06:31"
+   },
+   {
+    "type": "high",
+    "time": "12:38"
+   },
+   {
+    "type": "low",
+    "time": "18:41"
+   }
+  ],
+  "2027-01-27": [
+   {
+    "type": "high",
+    "time": "00:44"
+   },
+   {
+    "type": "low",
+    "time": "07:00"
+   },
+   {
+    "type": "high",
+    "time": "13:11"
+   },
+   {
+    "type": "low",
+    "time": "19:20"
+   }
+  ],
+  "2027-01-28": [
+   {
+    "type": "high",
+    "time": "01:19"
+   },
+   {
+    "type": "low",
+    "time": "07:28"
+   },
+   {
+    "type": "high",
+    "time": "13:47"
+   },
+   {
+    "type": "low",
+    "time": "20:06"
+   }
+  ],
+  "2027-01-29": [
+   {
+    "type": "high",
+    "time": "01:58"
+   },
+   {
+    "type": "low",
+    "time": "07:59"
+   },
+   {
+    "type": "high",
+    "time": "14:34"
+   },
+   {
+    "type": "low",
+    "time": "21:14"
+   }
+  ],
+  "2027-01-30": [
+   {
+    "type": "high",
+    "time": "03:00"
+   },
+   {
+    "type": "low",
+    "time": "08:42"
+   },
+   {
+    "type": "high",
+    "time": "15:54"
+   },
+   {
+    "type": "low",
+    "time": "23:35"
+   }
+  ],
+  "2027-01-31": [
+   {
+    "type": "high",
+    "time": "05:51"
+   },
+   {
+    "type": "low",
+    "time": "10:39"
+   },
+   {
+    "type": "high",
+    "time": "18:00"
+   }
+  ]
+ }
+}
