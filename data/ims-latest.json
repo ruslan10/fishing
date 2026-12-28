@@ -1,24 +1,12 @@
 {
  "available": true,
- "issued_at": "2026-12-28 00:03:00",
- "checked_at": "2026-12-28T13:59:17.430795+00:00",
+ "issued_at": "2026-12-28 16:04:00",
+ "checked_at": "2026-12-28T14:59:46.084725+00:00",
  "source_url": "https://ims.gov.il/he/coasts",
  "regions": {
   "north": {
    "name_he": "חוף צפון",
    "slots": [
-    {
-     "valid_from": "2026-12-28 08:00:00",
-     "valid_to": "2026-12-28 20:00:00",
-     "wave_from_cm": 340.0,
-     "wave_to_cm": 450.0,
-     "wind_speed_from": 20.0,
-     "wind_speed_to": 50.0,
-     "wind_dir_from": 225.0,
-     "wind_dir_to": 270.0,
-     "sea_temp": 20.0,
-     "sea_state_he": "רוגש עד סוער"
-    },
     {
      "valid_from": "2026-12-28 20:00:00",
      "valid_to": "2026-12-29 08:00:00",
@@ -26,6 +14,18 @@
      "wave_to_cm": 400.0,
      "wind_speed_from": 15.0,
      "wind_speed_to": 45.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 270.0,
+     "sea_temp": 20.0,
+     "sea_state_he": "גבה גלים עד רוגש"
+    },
+    {
+     "valid_from": "2026-12-29 08:00:00",
+     "valid_to": "2026-12-29 20:00:00",
+     "wave_from_cm": 160.0,
+     "wave_to_cm": 300.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 30.0,
      "wind_dir_from": 225.0,
      "wind_dir_to": 270.0,
      "sea_temp": 20.0,
@@ -37,24 +37,24 @@
    "name_he": "חוף מרכז",
    "slots": [
     {
-     "valid_from": "2026-12-28 08:00:00",
-     "valid_to": "2026-12-28 20:00:00",
-     "wave_from_cm": 340.0,
-     "wave_to_cm": 450.0,
-     "wind_speed_from": 20.0,
-     "wind_speed_to": 50.0,
-     "wind_dir_from": 225.0,
-     "wind_dir_to": 270.0,
-     "sea_temp": 20.0,
-     "sea_state_he": "רוגש עד סוער"
-    },
-    {
      "valid_from": "2026-12-28 20:00:00",
      "valid_to": "2026-12-29 08:00:00",
      "wave_from_cm": 220.0,
      "wave_to_cm": 400.0,
      "wind_speed_from": 15.0,
      "wind_speed_to": 45.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 270.0,
+     "sea_temp": 20.0,
+     "sea_state_he": "גבה גלים עד רוגש"
+    },
+    {
+     "valid_from": "2026-12-29 08:00:00",
+     "valid_to": "2026-12-29 20:00:00",
+     "wave_from_cm": 160.0,
+     "wave_to_cm": 300.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 30.0,
      "wind_dir_from": 225.0,
      "wind_dir_to": 270.0,
      "sea_temp": 20.0,
@@ -66,24 +66,24 @@
    "name_he": "חוף דרום",
    "slots": [
     {
-     "valid_from": "2026-12-28 08:00:00",
-     "valid_to": "2026-12-28 20:00:00",
-     "wave_from_cm": 340.0,
-     "wave_to_cm": 450.0,
-     "wind_speed_from": 20.0,
-     "wind_speed_to": 50.0,
-     "wind_dir_from": 225.0,
-     "wind_dir_to": 270.0,
-     "sea_temp": 20.0,
-     "sea_state_he": "רוגש עד סוער"
-    },
-    {
      "valid_from": "2026-12-28 20:00:00",
      "valid_to": "2026-12-29 08:00:00",
      "wave_from_cm": 220.0,
      "wave_to_cm": 400.0,
      "wind_speed_from": 15.0,
      "wind_speed_to": 45.0,
+     "wind_dir_from": 225.0,
+     "wind_dir_to": 270.0,
+     "sea_temp": 20.0,
+     "sea_state_he": "גבה גלים עד רוגש"
+    },
+    {
+     "valid_from": "2026-12-29 08:00:00",
+     "valid_to": "2026-12-29 20:00:00",
+     "wave_from_cm": 160.0,
+     "wave_to_cm": 300.0,
+     "wind_speed_from": 15.0,
+     "wind_speed_to": 30.0,
      "wind_dir_from": 225.0,
      "wind_dir_to": 270.0,
      "sea_temp": 20.0,
