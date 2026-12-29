@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:25:33+02:00",
+ "generated_at": "2026-12-29T17:14:27+02:00",
  "beaches": {
   "achziv": {
    "cell_lat": 33.062,
@@ -1069,7 +1069,7 @@
  "source": {
   "provider_status": {
    "state": "not_updating",
-   "checked_at": "2026-12-29T14:25:33+02:00",
+   "checked_at": "2026-12-29T17:14:27+02:00",
    "affected_after_utc": null,
    "provider_arco_updated_at": "2026-12-29T12:19:47.964Z",
    "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_PHY_006_013/description",
