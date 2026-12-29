@@ -244,6 +244,8 @@ async function loadJson(p){
   ]);
   let liveWaveProviderStatus=null;
   if(!issueParam){try{liveWaveProviderStatus=await loadJson('data/wave-provider-status.json');}catch{}}
+  let liveSalinityProviderStatus=null;
+  if(!issueParam){try{liveSalinityProviderStatus=await loadJson('data/salinity-provider-status.json');}catch{}}
   appEl.dataset.issueId=latest.meta.issue_id;
   let change48=latest.change48||{days:{}};
   let officialIMS=latest.ims;
@@ -373,6 +375,11 @@ function windowModelHeights(bd,day,w){
   return `<div class="window-model-heights" style="line-height:1.3"><span style="font-size:9px;color:#94a3b8">מודלים · ס״מ</span>${rows.join('')}</div>`;
 }
 
+function salinityProviderNotice(){
+  if(liveSalinityProviderStatus?.state!=='updating') return '';
+  return '<div class="wave-provider-warning" role="note" style="margin:10px 0;padding:10px 12px;border:1px solid var(--warn-fg);border-radius:10px;color:var(--warn-fg);font-size:12px;line-height:1.7">מליחות: עדכון אצל הספק; ייתכן שנתוני המליחות טרם עודכנו.</div>';
+}
+
 function waveProviderNotice(bd){
   const frozen=bd?.wave_provenance?.copernicus_provider_status;
   const status=liveWaveProviderStatus&&(!frozen||Date.parse(liveWaveProviderStatus.checked_at)>Date.parse(frozen.checked_at))?liveWaveProviderStatus:frozen;
@@ -413,6 +420,7 @@ function modelComparison(bd,day){
     <div class="tabs">${beachesCfg.regions.map(r=>`<div class="tab ${r.id===curRegion?'on':''}" data-region="${r.id}">${r.name_he}</div>`).join('')}</div>
     <select class="beachsel" aria-label="בחירת חוף">${regionBeaches.map(b=>`<option value="${b.id}" ${b.id===curBeach?'selected':''}>${b.name_he}</option>`).join('')}</select>
       ${waveProviderNotice(bd)}
+      ${salinityProviderNotice()}
       <h3 class="sec">בחירת יום · מגמות והשוואה לשבוע</h3>
       <div class="card"><div class="days">${bd.days.map((d,i)=>{
         const wd = HEB_DAYS[new Date(d.date+'T12:00:00').getDay()];
@@ -548,7 +556,7 @@ function modelComparison(bd,day){
   // Live re-render: past windows, best-window recommendation and issue-age warning are computed
   // at render time, so an open page stays truthful as time passes.
   if(releaseView)requestAnimationFrame(()=>scrollTo(0,Number(releaseView.scroll)||0));
-  if(!issueParam) setInterval(async()=>{try{officialIMS=await loadJson('data/ims-latest.json');try{liveWaveProviderStatus=await loadJson('data/wave-provider-status.json');}catch{}const y=scrollY;render();scrollTo(0,y);}catch(e){}},3600000);
+  if(!issueParam) setInterval(async()=>{try{officialIMS=await loadJson('data/ims-latest.json');try{liveWaveProviderStatus=await loadJson('data/wave-provider-status.json');}catch{}try{liveSalinityProviderStatus=await loadJson('data/salinity-provider-status.json');}catch{}const y=scrollY;render();scrollTo(0,y);}catch(e){}},3600000);
   let lastSig = '';
   setInterval(()=>{ const nw = nowIL(); const age = issueAgeInfo(); const sig = nw.date+'|'+nw.hour+'|'+age.old;
     if(sig!==lastSig){ lastSig=sig; const y=window.scrollY; try{ render(); }catch(e){} window.scrollTo(0,y); } }, 60000);

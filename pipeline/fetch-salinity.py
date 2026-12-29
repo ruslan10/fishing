@@ -25,6 +25,7 @@ permits derivative works + redistribution with clearly visible credit. The site 
 carries "Generated using E.U. Copernicus Marine Service Information" and the product DOI.
 """
 import json
+import logging
 import os
 import sys
 import subprocess
@@ -51,7 +52,21 @@ def main() -> int:
         return 1
 
     import copernicusmarine as cm
+    from wave_provider_status import SalinityStatusCapture
 
+    status_capture = SalinityStatusCapture()
+    provider_logger = logging.getLogger("copernicusmarine")
+    provider_logger.addHandler(status_capture)
+    # Observe the exact catalogue response open_dataset already uses, no second fetch.
+    from copernicusmarine.core_functions import services_utils
+    original_metadata = services_utils.get_dataset_metadata
+
+    def capture_metadata(*args, **kwargs):
+        dataset = original_metadata(*args, **kwargs)
+        status_capture.observe_dataset(dataset)
+        return dataset
+
+    services_utils.get_dataset_metadata = capture_metadata
     beaches = json.loads((DATA / "beaches.json").read_text(encoding="utf8"))
     items = beaches if isinstance(beaches, list) else beaches.get("beaches", beaches)
 
@@ -61,17 +76,21 @@ def main() -> int:
     start_utc = datetime.combine(day0, datetime.min.time(), TZ).astimezone(timezone.utc)
     end_utc = start_utc + timedelta(days=7)
 
-    ds = cm.open_dataset(
-        username=os.environ["COPERNICUSMARINE_SERVICE_USERNAME"],
-        password=os.environ["COPERNICUSMARINE_SERVICE_PASSWORD"],
-        dataset_id=DATASET_ID,
-        minimum_longitude=34.2,
-        maximum_longitude=35.4,
-        minimum_latitude=31.3,
-        maximum_latitude=33.3,
-        start_datetime=start_utc.isoformat(),
-        end_datetime=end_utc.isoformat(),
-    )
+    try:
+        ds = cm.open_dataset(
+            username=os.environ["COPERNICUSMARINE_SERVICE_USERNAME"],
+            password=os.environ["COPERNICUSMARINE_SERVICE_PASSWORD"],
+            dataset_id=DATASET_ID,
+            minimum_longitude=34.2,
+            maximum_longitude=35.4,
+            minimum_latitude=31.3,
+            maximum_latitude=33.3,
+            start_datetime=start_utc.isoformat(),
+            end_datetime=end_utc.isoformat(),
+        )
+    finally:
+        services_utils.get_dataset_metadata = original_metadata
+        provider_logger.removeHandler(status_capture)
     lat = ds.latitude.values
     lon = ds.longitude.values
     LON, LAT = np.meshgrid(lon, lat)
@@ -120,7 +139,13 @@ def main() -> int:
                 "days": beach_days,
             }
 
+    previous_status = None
+    try:
+        previous_status = json.loads((DATA / "salinity-provider-status.json").read_text())
+    except (OSError, ValueError):
+        pass
     out["source"] = {
+        "provider_status": status_capture.status(now_local.isoformat(timespec="seconds"), previous_status),
         "dataset_id": DATASET_ID,
         "product_id": PRODUCT_ID,
         "product_doi": PRODUCT_DOI,
@@ -135,6 +160,12 @@ def main() -> int:
     tmp = DATA / "salinity.json.tmp"
     tmp.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf8")
     tmp.replace(DATA / "salinity.json")
+    status_tmp = DATA / "salinity-provider-status.json.tmp"
+    status_tmp.write_text(
+        json.dumps(out["source"]["provider_status"], ensure_ascii=False, indent=2) + "\n",
+        encoding="utf8",
+    )
+    status_tmp.replace(DATA / "salinity-provider-status.json")
     print(f"salinity: {len(out['beaches'])}/19 beaches, days {days[0]}..{days[-1]}")
     return 0
 
