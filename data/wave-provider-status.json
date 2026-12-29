@@ -1,7 +1,7 @@
 {
-  "state": "not_updating",
-  "checked_at": "2026-12-29T17:14:03+02:00",
-  "affected_after_utc": null,
+  "state": "updating",
+  "checked_at": "2026-12-29T19:58:32+02:00",
+  "affected_after_utc": "2027-01-07T12:00:00.000Z",
   "provider_arco_updated_at": "2026-12-29T02:43:20.622Z",
   "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
   "evidence": "provider catalogue metadata used by normal open_dataset",
