@@ -491,7 +491,7 @@
   ]
  },
  "environment_history": {
-  "retrieved_at": "2027-01-02T03:15:24.005109+02:00",
+  "retrieved_at": "2027-01-02T06:07:23.938952+02:00",
   "date": "2027-01-02",
   "cutoff": "2027-01-02T00:00:00+02:00",
   "source_kind": "modeled_recent_past_not_observations",
@@ -1615,20 +1615,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 3,
-      "wind": 16.6,
-      "rain": 0.88
+      "wind": 16.2,
+      "rain": 0.95
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3.04,
-      "wind": 13.5,
-      "rain": 0.75
+      "wind": 11.2,
+      "rain": 0.9
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.1,
-      "wind": 14.2,
-      "rain": 0.63
+      "wind": 8.5,
+      "rain": 0.85
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -3069,20 +3069,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.96,
-      "wind": 15.4,
-      "rain": 0.8
+      "wind": 15,
+      "rain": 0.87
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3,
-      "wind": 12,
-      "rain": 0.7
+      "wind": 9.7,
+      "rain": 0.85
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.04,
-      "wind": 13.3,
-      "rain": 0.6
+      "wind": 7.6,
+      "rain": 0.83
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -4523,20 +4523,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.12,
-      "wind": 14.9,
-      "rain": 0.73
+      "wind": 14.5,
+      "rain": 0.8
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.16,
-      "wind": 11.2,
-      "rain": 0.65
+      "wind": 8.9,
+      "rain": 0.8
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 2.18,
-      "wind": 12.7,
-      "rain": 0.58
+      "wind": 7.1,
+      "rain": 0.8
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -5978,19 +5978,19 @@
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.88,
       "wind": 14.7,
-      "rain": 0.75
+      "rain": 0.92
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.9,
-      "wind": 13.6,
-      "rain": 0.6
+      "wind": 12.9,
+      "rain": 0.95
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 2.94,
-      "wind": 14,
-      "rain": 0.45
+      "wind": 12,
+      "rain": 0.98
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -7431,20 +7431,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 3.14,
-      "wind": 17.4,
-      "rain": 0.53
+      "wind": 17.3,
+      "rain": 0.7
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3.18,
-      "wind": 15.6,
-      "rain": 0.45
+      "wind": 14.9,
+      "rain": 0.8
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.22,
-      "wind": 15,
-      "rain": 0.38
+      "wind": 13,
+      "rain": 0.9
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -8885,20 +8885,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 3.06,
-      "wind": 16.1,
-      "rain": 0.45
+      "wind": 16.8,
+      "rain": 0.52
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3.12,
-      "wind": 13.1,
-      "rain": 0.4
+      "wind": 13.7,
+      "rain": 0.55
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.16,
-      "wind": 13.1,
-      "rain": 0.35
+      "wind": 12.2,
+      "rain": 0.58
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -10339,20 +10339,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.94,
-      "wind": 13.2,
-      "rain": 0.4
+      "wind": 13.5,
+      "rain": 0.43
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3,
-      "wind": 10.7,
-      "rain": 0.4
+      "wind": 9.7,
+      "rain": 0.45
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.04,
-      "wind": 11,
-      "rain": 0.4
+      "wind": 8.3,
+      "rain": 0.48
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -11793,20 +11793,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.94,
-      "wind": 13.2,
-      "rain": 0.4
+      "wind": 13.5,
+      "rain": 0.43
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3,
-      "wind": 10.7,
-      "rain": 0.4
+      "wind": 9.7,
+      "rain": 0.45
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.04,
-      "wind": 11,
-      "rain": 0.4
+      "wind": 8.3,
+      "rain": 0.48
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -13247,20 +13247,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.94,
-      "wind": 10.4,
-      "rain": 0.4
+      "wind": 10.6,
+      "rain": 0.43
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3,
-      "wind": 9,
-      "rain": 0.4
+      "wind": 8.1,
+      "rain": 0.45
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.04,
-      "wind": 10.7,
-      "rain": 0.4
+      "wind": 8,
+      "rain": 0.48
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -14701,19 +14701,19 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 3.06,
-      "wind": 15.8,
+      "wind": 15.7,
       "rain": 0.3
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3.1,
-      "wind": 14.7,
+      "wind": 13.1,
       "rain": 0.3
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.16,
-      "wind": 17.1,
+      "wind": 12.9,
       "rain": 0.3
      },
      {
@@ -16155,20 +16155,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.98,
-      "wind": 12.4,
-      "rain": 0.35
+      "wind": 12.7,
+      "rain": 0.3
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 3.06,
-      "wind": 9,
-      "rain": 0.4
+      "wind": 8.3,
+      "rain": 0.3
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.12,
-      "wind": 9,
-      "rain": 0.45
+      "wind": 6.4,
+      "rain": 0.3
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -17609,20 +17609,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.88,
-      "wind": 9.4,
-      "rain": 0.35
+      "wind": 9.6,
+      "rain": 0.3
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.98,
-      "wind": 6.7,
-      "rain": 0.4
+      "wind": 6,
+      "rain": 0.3
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.06,
-      "wind": 8.3,
-      "rain": 0.45
+      "wind": 5.6,
+      "rain": 0.3
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -19063,20 +19063,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.88,
-      "wind": 13.4,
-      "rain": 0.25
+      "wind": 13.9,
+      "rain": 0.2
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.98,
-      "wind": 9.6,
-      "rain": 0.3
+      "wind": 10.2,
+      "rain": 0.2
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.06,
-      "wind": 9.6,
-      "rain": 0.35
+      "wind": 8.8,
+      "rain": 0.2
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -20517,20 +20517,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.86,
-      "wind": 16.9,
-      "rain": 0.25
+      "wind": 17.4,
+      "rain": 0.2
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.96,
-      "wind": 11.8,
-      "rain": 0.3
+      "wind": 12.4,
+      "rain": 0.2
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.04,
-      "wind": 10.6,
-      "rain": 0.35
+      "wind": 9.9,
+      "rain": 0.2
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -21971,20 +21971,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.86,
-      "wind": 17.6,
-      "rain": 0.18
+      "wind": 17.5,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.96,
-      "wind": 12.6,
-      "rain": 0.25
+      "wind": 12.1,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 3.04,
-      "wind": 11.3,
-      "rain": 0.33
+      "wind": 9.6,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -23425,20 +23425,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.56,
-      "wind": 12.9,
-      "rain": 0.18
+      "wind": 12.8,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.66,
-      "wind": 8.2,
-      "rain": 0.25
+      "wind": 7.7,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 2.74,
-      "wind": 9,
-      "rain": 0.33
+      "wind": 7.3,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -24879,20 +24879,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.34,
-      "wind": 13.5,
-      "rain": 0.15
+      "wind": 13.9,
+      "rain": 0.08
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.42,
-      "wind": 9.6,
-      "rain": 0.2
+      "wind": 9.5,
+      "rain": 0.05
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 2.5,
-      "wind": 8.8,
-      "rain": 0.25
+      "wind": 7.7,
+      "rain": 0.03
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -26333,20 +26333,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.34,
-      "wind": 15.2,
-      "rain": 0.13
+      "wind": 15.7,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.42,
-      "wind": 10.9,
-      "rain": 0.15
+      "wind": 11.3,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 2.5,
-      "wind": 9,
-      "rain": 0.18
+      "wind": 8.8,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -27787,20 +27787,20 @@
      {
       "time": "2027-01-06T16:00+00:00",
       "wave": 2.52,
-      "wind": 15.2,
-      "rain": 0.13
+      "wind": 15.7,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T17:00+00:00",
       "wave": 2.6,
-      "wind": 10.8,
-      "rain": 0.15
+      "wind": 11.2,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T18:00+00:00",
       "wave": 2.7,
-      "wind": 8.8,
-      "rain": 0.18
+      "wind": 8.7,
+      "rain": 0.1
      },
      {
       "time": "2027-01-06T19:00+00:00",
@@ -36953,9 +36953,9 @@
    "wave_cm": "<50;50..100;>100..<200;200..300;>300",
    "wind_kmh": "<12;12..<20;20..<29;29..<50;>=50"
   },
-  "issue_id": "2027-01-02T03-15-26-3e41b5",
-  "issued_at_local": "2027-01-02T03:15:26",
-  "issued_at_utc": "2027-01-02T01:15:26.532Z",
+  "issue_id": "2027-01-02T06-07-25-bfd333",
+  "issued_at_local": "2027-01-02T06:07:25",
+  "issued_at_utc": "2027-01-02T04:07:25.917Z",
   "timezone": "Asia/Jerusalem",
   "valid_from": "2027-01-02",
   "valid_to": "2027-01-08",
@@ -36967,11 +36967,11 @@
     "ncep_gfswave025"
    ],
    "spread": "largest simultaneous hourly spread, never a calibrated confidence interval",
-   "copernicus_retrieved_at": "2027-01-02T03:14:52+02:00",
+   "copernicus_retrieved_at": "2027-01-02T06:06:53+02:00",
    "copernicus_provider_status": {
-    "state": "not_updating",
-    "checked_at": "2027-01-02T03:14:52+02:00",
-    "affected_after_utc": null,
+    "state": "updating",
+    "checked_at": "2027-01-02T06:06:53+02:00",
+    "affected_after_utc": "2027-01-01T00:00:00.000Z",
     "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
     "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
     "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -37060,7 +37060,7 @@
   },
   "scoring_note_he": "כרטיסי הדגים איכותניים בלבד, בהיקף דיג ז'ירז'ור מהחוף - ללא ציון התאמה מספרי: אין מקור מאומת לספי עונה/שעות/גלים/רוח/טמפרטורה למין. צבע הגלים וצבע הרוח המתמשכת מוצגים בנפרד, לפי השיא היומי או בטווח השעות. עמודת התנאים מחזירה את ציון ההשוואה הניסיוני המקורי 0–100, המחושב מממוצעי החלון ומשבים, בנפרד מסולם הצבעים של המדידות. הסולם מקומי וניסיוני, לא תחזית תפיסה ולא דירוג בטיחות.",
   "stale_beaches": [],
-  "issue_file": "issues/2027-01-02T03-15-26-3e41b5.json"
+  "issue_file": "issues/2027-01-02T06-07-25-bfd333.json"
  },
  "beaches": [
   {
@@ -37069,7 +37069,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 33.0625,
     "cell_lon": 35.083336,
     "dist_km": 1.9,
@@ -37086,9 +37086,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -37096,15 +37096,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 33.0625,
@@ -39711,7 +39711,7 @@
        "wave_max": 0.41,
        "wind_min_kmh": 10.1,
        "wind_max_kmh": 10.4,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -41806,21 +41806,21 @@
        "sea_level": -0.19,
        "current_vel": 1,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 14.8,
-       "wind_dir": "דרום",
-       "wind_deg": 202,
-       "gust_kmh": 27.2,
-       "air_temp": 14.4,
-       "pressure": 1011.5,
-       "humidity": 74.7,
-       "precip": 2.3,
+       "wind_kmh": 12,
+       "wind_dir": "דרום-מערב",
+       "wind_deg": 210,
+       "gust_kmh": 20.3,
+       "air_temp": 14.8,
+       "pressure": 1012.3,
+       "humidity": 78.7,
+       "precip": 2.7,
        "wx_code": 61,
        "is_day": 0,
-       "score": 32,
+       "score": 41,
        "wave_min": 3.81,
        "wave_max": 3.83,
-       "wind_min_kmh": 13.5,
-       "wind_max_kmh": 16.6,
+       "wind_min_kmh": 8.5,
+       "wind_max_kmh": 16.2,
        "past": false
       },
       {
@@ -42930,7 +42930,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 33.020832,
     "cell_lon": 35.083336,
     "dist_km": 1.9,
@@ -42947,9 +42947,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -42957,15 +42957,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 33.020832,
@@ -45572,7 +45572,7 @@
        "wave_max": 0.4,
        "wind_min_kmh": 6.8,
        "wind_max_kmh": 7.6,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -47667,21 +47667,21 @@
        "sea_level": -0.19,
        "current_vel": 1.3,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 13.6,
+       "wind_kmh": 10.8,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 208,
-       "gust_kmh": 25,
-       "air_temp": 14.2,
-       "pressure": 1011.5,
-       "humidity": 74.3,
-       "precip": 2.1,
+       "wind_deg": 215,
+       "gust_kmh": 18.2,
+       "air_temp": 14.6,
+       "pressure": 1012.3,
+       "humidity": 78.3,
+       "precip": 2.5,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.5,
        "wave_max": 3.51,
-       "wind_min_kmh": 12,
-       "wind_max_kmh": 15.4,
+       "wind_min_kmh": 7.6,
+       "wind_max_kmh": 15,
        "past": false
       },
       {
@@ -48791,7 +48791,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.9375,
     "cell_lon": 35.041668,
     "dist_km": 4.2,
@@ -48808,9 +48808,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -48818,15 +48818,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.9375,
@@ -51433,7 +51433,7 @@
        "wave_max": 0.41,
        "wind_min_kmh": 5.7,
        "wind_max_kmh": 6.6,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -53528,21 +53528,21 @@
        "sea_level": -0.18,
        "current_vel": 1.2,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 12.9,
+       "wind_kmh": 10.2,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 210,
-       "gust_kmh": 23,
-       "air_temp": 14.2,
-       "pressure": 1011.6,
-       "humidity": 74,
-       "precip": 2,
+       "wind_deg": 218,
+       "gust_kmh": 16.2,
+       "air_temp": 14.5,
+       "pressure": 1012.4,
+       "humidity": 78,
+       "precip": 2.4,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.5,
        "wave_max": 3.53,
-       "wind_min_kmh": 11.2,
-       "wind_max_kmh": 14.9,
+       "wind_min_kmh": 7.1,
+       "wind_max_kmh": 14.5,
        "past": false
       },
       {
@@ -54652,7 +54652,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.854168,
     "cell_lon": 34.958336,
     "dist_km": 3.2,
@@ -54669,9 +54669,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -54679,15 +54679,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.854168,
@@ -57294,7 +57294,7 @@
        "wave_max": 0.41,
        "wind_min_kmh": 6.3,
        "wind_max_kmh": 6.7,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -59389,20 +59389,20 @@
        "sea_level": -0.18,
        "current_vel": 1.4,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 14.1,
+       "wind_kmh": 13.2,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 220,
-       "gust_kmh": 30.6,
-       "air_temp": 12.9,
-       "pressure": 1011.6,
-       "humidity": 81,
-       "precip": 1.8,
+       "wind_deg": 231,
+       "gust_kmh": 26.8,
+       "air_temp": 13.9,
+       "pressure": 1012.4,
+       "humidity": 72.7,
+       "precip": 2.9,
        "wx_code": 61,
        "is_day": 0,
-       "score": 32,
+       "score": 41,
        "wave_min": 3.48,
        "wave_max": 3.52,
-       "wind_min_kmh": 13.6,
+       "wind_min_kmh": 12,
        "wind_max_kmh": 14.7,
        "past": false
       },
@@ -60513,7 +60513,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.729168,
     "cell_lon": 34.916668,
     "dist_km": 3,
@@ -60530,9 +60530,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -60540,15 +60540,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.729168,
@@ -63155,7 +63155,7 @@
        "wave_max": 0.41,
        "wind_min_kmh": 8,
        "wind_max_kmh": 9.7,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -65250,21 +65250,21 @@
        "sea_level": -0.17,
        "current_vel": 0.8,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 16,
+       "wind_kmh": 15.1,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 221,
-       "gust_kmh": 31.1,
-       "air_temp": 14.2,
-       "pressure": 1011.7,
-       "humidity": 80.7,
-       "precip": 1.4,
+       "wind_deg": 232,
+       "gust_kmh": 27.4,
+       "air_temp": 15.2,
+       "pressure": 1012.6,
+       "humidity": 72.7,
+       "precip": 2.4,
        "wx_code": 3,
        "is_day": 0,
        "score": 32,
        "wave_min": 3.64,
        "wave_max": 3.77,
-       "wind_min_kmh": 15,
-       "wind_max_kmh": 17.4,
+       "wind_min_kmh": 13,
+       "wind_max_kmh": 17.3,
        "past": false
       },
       {
@@ -66374,7 +66374,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.604168,
     "cell_lon": 34.875,
     "dist_km": 4,
@@ -66391,9 +66391,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -66401,15 +66401,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.604168,
@@ -69016,7 +69016,7 @@
        "wave_max": 0.41,
        "wind_min_kmh": 6.1,
        "wind_max_kmh": 7.6,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -71111,21 +71111,21 @@
        "sea_level": -0.17,
        "current_vel": 0.8,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 14.1,
+       "wind_kmh": 14.2,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 221,
-       "gust_kmh": 23.6,
-       "air_temp": 14.3,
-       "pressure": 1011.8,
-       "humidity": 81,
-       "precip": 1.2,
+       "wind_deg": 237,
+       "gust_kmh": 22.5,
+       "air_temp": 15.2,
+       "pressure": 1012.6,
+       "humidity": 73.7,
+       "precip": 1.6,
        "wx_code": 61,
        "is_day": 0,
        "score": 32,
        "wave_min": 3.93,
        "wave_max": 4.13,
-       "wind_min_kmh": 13.1,
-       "wind_max_kmh": 16.1,
+       "wind_min_kmh": 12.2,
+       "wind_max_kmh": 16.8,
        "past": false
       },
       {
@@ -72235,7 +72235,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.520832,
     "cell_lon": 34.875,
     "dist_km": 2.9,
@@ -72252,9 +72252,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -72262,15 +72262,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.520832,
@@ -74877,7 +74877,7 @@
        "wave_max": 0.4,
        "wind_min_kmh": 5.5,
        "wind_max_kmh": 6,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -76972,21 +76972,21 @@
        "sea_level": -0.17,
        "current_vel": 1.63,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 11.6,
+       "wind_kmh": 10.5,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 213,
-       "gust_kmh": 20,
-       "air_temp": 13.7,
-       "pressure": 1011.8,
-       "humidity": 81,
-       "precip": 1.2,
+       "wind_deg": 220,
+       "gust_kmh": 15.7,
+       "air_temp": 14.6,
+       "pressure": 1012.7,
+       "humidity": 75.7,
+       "precip": 1.4,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.53,
        "wave_max": 3.7,
-       "wind_min_kmh": 10.7,
-       "wind_max_kmh": 13.2,
+       "wind_min_kmh": 8.3,
+       "wind_max_kmh": 13.5,
        "past": false
       },
       {
@@ -78096,7 +78096,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.4375,
     "cell_lon": 34.833336,
     "dist_km": 4.2,
@@ -78113,9 +78113,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -78123,15 +78123,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.4375,
@@ -80738,7 +80738,7 @@
        "wave_max": 0.41,
        "wind_min_kmh": 5.5,
        "wind_max_kmh": 6,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -82833,21 +82833,21 @@
        "sea_level": -0.16,
        "current_vel": 0.8,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 11.6,
+       "wind_kmh": 10.5,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 213,
-       "gust_kmh": 20,
-       "air_temp": 13.7,
-       "pressure": 1011.8,
-       "humidity": 81,
-       "precip": 1.2,
+       "wind_deg": 220,
+       "gust_kmh": 15.7,
+       "air_temp": 14.6,
+       "pressure": 1012.7,
+       "humidity": 75.7,
+       "precip": 1.4,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.79,
        "wave_max": 3.92,
-       "wind_min_kmh": 10.7,
-       "wind_max_kmh": 13.2,
+       "wind_min_kmh": 8.3,
+       "wind_max_kmh": 13.5,
        "past": false
       },
       {
@@ -83957,7 +83957,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.395832,
     "cell_lon": 34.833336,
     "dist_km": 3.8,
@@ -83974,9 +83974,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -83984,15 +83984,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.395832,
@@ -86599,7 +86599,7 @@
        "wave_max": 0.41,
        "wind_min_kmh": 4.4,
        "wind_max_kmh": 4.7,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -88694,21 +88694,21 @@
        "sea_level": -0.16,
        "current_vel": 0.8,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 10,
+       "wind_kmh": 8.9,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 207,
-       "gust_kmh": 18.9,
-       "air_temp": 13.4,
-       "pressure": 1011.8,
-       "humidity": 82.7,
-       "precip": 1.2,
+       "wind_deg": 214,
+       "gust_kmh": 14.6,
+       "air_temp": 14.3,
+       "pressure": 1012.7,
+       "humidity": 77.7,
+       "precip": 1.4,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.7,
        "wave_max": 3.81,
-       "wind_min_kmh": 9,
-       "wind_max_kmh": 10.7,
+       "wind_min_kmh": 8,
+       "wind_max_kmh": 10.6,
        "past": false
       },
       {
@@ -89818,7 +89818,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.354168,
     "cell_lon": 34.833336,
     "dist_km": 4.1,
@@ -89835,9 +89835,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -89845,15 +89845,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.354168,
@@ -92460,7 +92460,7 @@
        "wave_max": 0.4,
        "wind_min_kmh": 5.7,
        "wind_max_kmh": 5.8,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -94555,21 +94555,21 @@
        "sea_level": -0.16,
        "current_vel": 0.6,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 15.9,
+       "wind_kmh": 13.9,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 221,
-       "gust_kmh": 26.1,
-       "air_temp": 14.7,
-       "pressure": 1011.9,
-       "humidity": 75.3,
+       "wind_deg": 232,
+       "gust_kmh": 21.6,
+       "air_temp": 15.6,
+       "pressure": 1012.7,
+       "humidity": 70,
        "precip": 0.9,
        "wx_code": 3,
        "is_day": 0,
-       "score": 32,
+       "score": 41,
        "wave_min": 3.44,
        "wave_max": 3.56,
-       "wind_min_kmh": 14.7,
-       "wind_max_kmh": 17.1,
+       "wind_min_kmh": 12.9,
+       "wind_max_kmh": 15.7,
        "past": false
       },
       {
@@ -95679,7 +95679,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.1875,
     "cell_lon": 34.791668,
     "dist_km": 2.5,
@@ -95696,9 +95696,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -95706,15 +95706,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.1875,
@@ -98321,7 +98321,7 @@
        "wave_max": 0.39,
        "wind_min_kmh": 4.3,
        "wind_max_kmh": 4.8,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -100416,21 +100416,21 @@
        "sea_level": -0.17,
        "current_vel": 0.8,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 10.1,
+       "wind_kmh": 9.1,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 222,
-       "gust_kmh": 20.7,
-       "air_temp": 14.2,
-       "pressure": 1012,
-       "humidity": 78,
-       "precip": 1.2,
+       "wind_deg": 236,
+       "gust_kmh": 16.6,
+       "air_temp": 15.3,
+       "pressure": 1012.9,
+       "humidity": 69.3,
+       "precip": 0.9,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.28,
        "wave_max": 3.39,
-       "wind_min_kmh": 9,
-       "wind_max_kmh": 12.4,
+       "wind_min_kmh": 6.4,
+       "wind_max_kmh": 12.7,
        "past": false
       },
       {
@@ -101540,7 +101540,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.0625,
     "cell_lon": 34.75,
     "dist_km": 2.4,
@@ -101557,9 +101557,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -101567,15 +101567,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.0625,
@@ -104182,7 +104182,7 @@
        "wave_max": 0.38,
        "wind_min_kmh": 3.2,
        "wind_max_kmh": 3.6,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -106277,21 +106277,21 @@
        "sea_level": -0.16,
        "current_vel": 0.67,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 8.1,
+       "wind_kmh": 7.1,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 217,
-       "gust_kmh": 19.1,
-       "air_temp": 14.2,
-       "pressure": 1012.1,
-       "humidity": 77.3,
-       "precip": 1.2,
+       "wind_deg": 231,
+       "gust_kmh": 14.9,
+       "air_temp": 15.2,
+       "pressure": 1012.9,
+       "humidity": 69,
+       "precip": 0.9,
        "wx_code": 61,
        "is_day": 0,
-       "score": 41,
+       "score": 46,
        "wave_min": 3.22,
        "wave_max": 3.33,
-       "wind_min_kmh": 6.7,
-       "wind_max_kmh": 9.4,
+       "wind_min_kmh": 5.6,
+       "wind_max_kmh": 9.6,
        "past": false
       },
       {
@@ -107401,7 +107401,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 32.0625,
     "cell_lon": 34.75,
     "dist_km": 2.2,
@@ -107418,9 +107418,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -107428,15 +107428,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 32.0625,
@@ -110043,7 +110043,7 @@
        "wave_max": 0.38,
        "wind_min_kmh": 4,
        "wind_max_kmh": 4.4,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -112138,21 +112138,21 @@
        "sea_level": -0.16,
        "current_vel": 0.67,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 10.9,
+       "wind_kmh": 11,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 229,
-       "gust_kmh": 21.4,
-       "air_temp": 14.8,
-       "pressure": 1012,
-       "humidity": 71.3,
-       "precip": 0.9,
+       "wind_deg": 245,
+       "gust_kmh": 20.7,
+       "air_temp": 16,
+       "pressure": 1012.8,
+       "humidity": 64.3,
+       "precip": 0.6,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.22,
        "wave_max": 3.33,
-       "wind_min_kmh": 9.6,
-       "wind_max_kmh": 13.4,
+       "wind_min_kmh": 8.8,
+       "wind_max_kmh": 13.9,
        "past": false
       },
       {
@@ -113262,7 +113262,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 31.979166,
     "cell_lon": 34.708336,
     "dist_km": 1.5,
@@ -113279,9 +113279,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -113289,15 +113289,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.979166,
@@ -115904,7 +115904,7 @@
        "wave_max": 0.37,
        "wind_min_kmh": 4.8,
        "wind_max_kmh": 5.1,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -117999,21 +117999,21 @@
        "sea_level": -0.17,
        "current_vel": 1.63,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 13.1,
+       "wind_kmh": 13.2,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 232,
-       "gust_kmh": 22.5,
-       "air_temp": 15.2,
-       "pressure": 1012,
-       "humidity": 69.7,
-       "precip": 0.9,
+       "wind_deg": 247,
+       "gust_kmh": 21.8,
+       "air_temp": 16.3,
+       "pressure": 1012.8,
+       "humidity": 62.3,
+       "precip": 0.6,
        "wx_code": 61,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.19,
        "wave_max": 3.33,
-       "wind_min_kmh": 10.6,
-       "wind_max_kmh": 16.9,
+       "wind_min_kmh": 9.9,
+       "wind_max_kmh": 17.4,
        "past": false
       },
       {
@@ -119123,7 +119123,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 31.9375,
     "cell_lon": 34.666668,
     "dist_km": 3.4,
@@ -119140,9 +119140,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -119150,15 +119150,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.9375,
@@ -121765,7 +121765,7 @@
        "wave_max": 0.36,
        "wind_min_kmh": 5,
        "wind_max_kmh": 5.2,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -123661,7 +123661,7 @@
      "air_temp_min": 10.7,
      "air_temp_max": 20.9,
      "pressure_min": 1010.7,
-     "pressure_max": 1013.3,
+     "pressure_max": 1013.5,
      "salinity_min": 39.25,
      "salinity_max": 39.28,
      "salinity_hours_valid": 24,
@@ -123860,21 +123860,21 @@
        "sea_level": -0.16,
        "current_vel": 0.9,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 13.8,
+       "wind_kmh": 13.1,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 219,
-       "gust_kmh": 25.7,
-       "air_temp": 14.7,
-       "pressure": 1012.1,
-       "humidity": 70.7,
-       "precip": 0.8,
+       "wind_deg": 230,
+       "gust_kmh": 21.8,
+       "air_temp": 15.7,
+       "pressure": 1012.9,
+       "humidity": 64.3,
+       "precip": 0.3,
        "wx_code": 3,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.31,
        "wave_max": 3.5,
-       "wind_min_kmh": 11.3,
-       "wind_max_kmh": 17.6,
+       "wind_min_kmh": 9.6,
+       "wind_max_kmh": 17.5,
        "past": false
       },
       {
@@ -124984,7 +124984,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 31.8125,
     "cell_lon": 34.625,
     "dist_km": 1.6,
@@ -125001,9 +125001,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -125011,15 +125011,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.8125,
@@ -127626,7 +127626,7 @@
        "wave_max": 0.34,
        "wind_min_kmh": 4.2,
        "wind_max_kmh": 4.5,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -129522,7 +129522,7 @@
      "air_temp_min": 10,
      "air_temp_max": 21.4,
      "pressure_min": 1010.8,
-     "pressure_max": 1013.4,
+     "pressure_max": 1013.5,
      "salinity_min": 39.23,
      "salinity_max": 39.24,
      "salinity_hours_valid": 24,
@@ -129721,21 +129721,21 @@
        "sea_level": -0.17,
        "current_vel": 1.7,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 10,
+       "wind_kmh": 9.3,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 218,
-       "gust_kmh": 20.2,
-       "air_temp": 14,
-       "pressure": 1012.1,
-       "humidity": 73.3,
-       "precip": 0.8,
+       "wind_deg": 229,
+       "gust_kmh": 16.2,
+       "air_temp": 15,
+       "pressure": 1012.9,
+       "humidity": 67.3,
+       "precip": 0.3,
        "wx_code": 3,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.15,
        "wave_max": 3.34,
-       "wind_min_kmh": 8.2,
-       "wind_max_kmh": 12.9,
+       "wind_min_kmh": 7.3,
+       "wind_max_kmh": 12.8,
        "past": false
       },
       {
@@ -130845,7 +130845,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 31.729166,
     "cell_lon": 34.583336,
     "dist_km": 2.4,
@@ -130862,9 +130862,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -130872,15 +130872,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.729166,
@@ -133487,7 +133487,7 @@
        "wave_max": 0.33,
        "wind_min_kmh": 4.2,
        "wind_max_kmh": 4.5,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -135383,7 +135383,7 @@
      "air_temp_min": 10.2,
      "air_temp_max": 21.3,
      "pressure_min": 1010.8,
-     "pressure_max": 1013.4,
+     "pressure_max": 1013.5,
      "salinity_min": 39.21,
      "salinity_max": 39.24,
      "salinity_hours_valid": 24,
@@ -135582,21 +135582,21 @@
        "sea_level": -0.16,
        "current_vel": 1.5,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 10.6,
+       "wind_kmh": 10.4,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 233,
+       "wind_deg": 242,
        "gust_kmh": 20.3,
-       "air_temp": 14.2,
-       "pressure": 1012.2,
-       "humidity": 72.7,
-       "precip": 0.6,
+       "air_temp": 15.5,
+       "pressure": 1012.9,
+       "humidity": 61,
+       "precip": 0.2,
        "wx_code": 3,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.06,
        "wave_max": 3.23,
-       "wind_min_kmh": 8.8,
-       "wind_max_kmh": 13.5,
+       "wind_min_kmh": 7.7,
+       "wind_max_kmh": 13.9,
        "past": false
       },
       {
@@ -136706,7 +136706,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 31.6875,
     "cell_lon": 34.541668,
     "dist_km": 3.2,
@@ -136723,9 +136723,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -136733,15 +136733,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.6875,
@@ -139348,7 +139348,7 @@
        "wave_max": 0.33,
        "wind_min_kmh": 4.4,
        "wind_max_kmh": 4.7,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -141244,7 +141244,7 @@
      "air_temp_min": 10.1,
      "air_temp_max": 20.7,
      "pressure_min": 1010.9,
-     "pressure_max": 1013.4,
+     "pressure_max": 1013.5,
      "salinity_min": 39.2,
      "salinity_max": 39.22,
      "salinity_hours_valid": 24,
@@ -141443,21 +141443,21 @@
        "sea_level": -0.16,
        "current_vel": 1,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 11.7,
+       "wind_kmh": 11.9,
        "wind_dir": "דרום-מערב",
-       "wind_deg": 235,
-       "gust_kmh": 22,
-       "air_temp": 14.2,
-       "pressure": 1012.2,
-       "humidity": 69,
-       "precip": 0.5,
+       "wind_deg": 247,
+       "gust_kmh": 23.2,
+       "air_temp": 15.6,
+       "pressure": 1012.9,
+       "humidity": 57.7,
+       "precip": 0.3,
        "wx_code": 3,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.02,
        "wave_max": 3.19,
-       "wind_min_kmh": 9,
-       "wind_max_kmh": 15.2,
+       "wind_min_kmh": 8.8,
+       "wind_max_kmh": 15.7,
        "past": false
       },
       {
@@ -142567,7 +142567,7 @@
    "wave_provenance": {
     "primary": "copernicus_med",
     "primary_label": "Copernicus MED-WAV",
-    "retrieved_at": "2027-01-02T03:14:52+02:00",
+    "retrieved_at": "2027-01-02T06:06:53+02:00",
     "cell_lat": 31.645834,
     "cell_lon": 34.5,
     "dist_km": 3.7,
@@ -142584,9 +142584,9 @@
      "time_note": "hourly valid times; retrieval time is not an asserted model initialization time",
      "attribution": "Generated using E.U. Copernicus Marine Service Information",
      "provider_status": {
-      "state": "not_updating",
-      "checked_at": "2027-01-02T03:14:52+02:00",
-      "affected_after_utc": null,
+      "state": "updating",
+      "checked_at": "2027-01-02T06:06:53+02:00",
+      "affected_after_utc": "2027-01-01T00:00:00.000Z",
       "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
       "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
       "evidence": "provider catalogue metadata used by normal open_dataset",
@@ -142594,15 +142594,15 @@
      }
     },
     "copernicus_provider_status": {
-     "state": "not_updating",
-     "checked_at": "2027-01-02T03:14:52+02:00",
-     "affected_after_utc": null,
+     "state": "updating",
+     "checked_at": "2027-01-02T06:06:53+02:00",
+     "affected_after_utc": "2027-01-01T00:00:00.000Z",
      "provider_arco_updated_at": "2027-01-01T18:12:24.725Z",
      "source_url": "https://data.marine.copernicus.eu/product/MEDSEA_ANALYSISFORECAST_WAV_006_017/description",
      "evidence": "provider catalogue metadata used by normal open_dataset",
      "meaning": "Provider update status, not proof of wrong values or a new model run; retrieval time is not model initialization time."
     },
-    "comparison_retrieved_at": "2027-01-02T01:15:26.532Z",
+    "comparison_retrieved_at": "2027-01-02T04:07:25.917Z",
     "model_series": {
      "copernicus_med": {
       "cell_lat": 31.645834,
@@ -145209,7 +145209,7 @@
        "wave_max": 0.34,
        "wind_min_kmh": 4.1,
        "wind_max_kmh": 4.6,
-       "past": false
+       "past": true
       },
       {
        "from": "06:00",
@@ -147105,7 +147105,7 @@
      "air_temp_min": 10.3,
      "air_temp_max": 21.4,
      "pressure_min": 1010.8,
-     "pressure_max": 1013.3,
+     "pressure_max": 1013.5,
      "salinity_min": 39.19,
      "salinity_max": 39.24,
      "salinity_hours_valid": 24,
@@ -147304,21 +147304,21 @@
        "sea_level": -0.16,
        "current_vel": 1,
        "current_dir": "צפון-מזרח",
-       "wind_kmh": 11.6,
-       "wind_dir": "דרום-מערב",
-       "wind_deg": 236,
-       "gust_kmh": 21.8,
-       "air_temp": 14.2,
-       "pressure": 1012.2,
-       "humidity": 70,
-       "precip": 0.5,
+       "wind_kmh": 11.9,
+       "wind_dir": "מערב",
+       "wind_deg": 248,
+       "gust_kmh": 23,
+       "air_temp": 15.6,
+       "pressure": 1012.9,
+       "humidity": 58.3,
+       "precip": 0.3,
        "wx_code": 3,
        "is_day": 0,
        "score": 41,
        "wave_min": 3.01,
        "wave_max": 3.18,
-       "wind_min_kmh": 8.8,
-       "wind_max_kmh": 15.2,
+       "wind_min_kmh": 8.7,
+       "wind_max_kmh": 15.7,
        "past": false
       },
       {
